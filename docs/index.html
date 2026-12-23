@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loot Tracker — Black Desert Online grind tracker for Windows and Linux</title>
+<meta name="description" content="Track loot, silver per hour, Agris and zone events in Black Desert Online. Download Loot Tracker for Windows or Linux.">
+<meta name="theme-color" content="#090a12">
+<link rel="icon" href="LootTracker.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><nav aria-label="Main"><a class="brand" href="./"><img src="LootTracker.png" width="38" height="38" alt="">Loot Tracker</a>
+<a class="wide" href="#preview">Dashboard</a><a href="#setup">Setup</a><a class="wide" href="#faq">FAQ</a>
+<a href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest">Releases ↗</a></nav></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="label">Black Desert Online</p>
+<h1>Track your <em>grind.</em></h1>
+<p class="intro">See your loot, kills and silver per hour as you play. Compare runs to find out which grind spots pay off.</p>
+<div class="downloads">
+<a class="button" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M1 3 8.5 2v7H1zm9-1.2L19 .5V9h-9zM1 10.5h7.5V18L1 17zm9 0h9v9l-9-1.3z"/></svg>Download for Windows</a>
+<a class="button linux" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64"><svg aria-hidden="true" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Linux</a>
+</div>
+<small>64-bit desktop app <span>·</span> No account required</small>
+</div></section>
+<section class="wrap preview" id="preview">
+<div class="caption"><h2>Live session</h2><a href="session.png">View full size ↗</a></div>
+<a href="session.png"><img class="screen" src="session.png" alt="Example Event Horizon session showing the hourly pace chart, loot breakdown, Agris balance and zone events" width="1360" height="850"></a>
+<p class="sample">Sample session · Event Horizon</p>
+<div class="features">
+<article><h3>Follow your pace</h3><p>Keep the overlay over the game. Your first recognized trash pickup starts the timer, and breaks are excluded from your hourly rates.</p></article>
+<article><h3>See what paid off</h3><p>Open the pickup timeline to see which monsters dropped your loot. Check how much trash came from random events and how much Agris you spent.</p></article>
+<article><h3>Compare runs fairly</h3><p>Zone insights estimates your pace with Agris off and a level-two loot scroll. Compare full runs of at least 30 active minutes on the same basis.</p></article>
+</div></section>
+<section id="setup"><div class="wrap split"><div><p class="label">Getting started</p><h2>Before your first run</h2></div>
+<div><h3>Windows x64</h3><p>Save <code>LootTracker.exe</code> in a writable folder and double-click it. Windows asks for administrator approval to start the game traffic recorder. The executable has no Windows publisher certificate.</p>
+<h3>Linux x86-64</h3><p>Allow execution in file properties or run the command below in your download folder. Open the file and approve the recorder permission.</p>
+<pre>chmod +x LootTracker-linux-x86_64</pre>
+<p>Built on Ubuntu 24.04. Requires X11 or XWayland, standard graphics libraries, <code>pkexec</code> and <code>setcap</code>.</p>
+<h3>In Black Desert</h3><p>Start grinding and check Live session for your first drops. To position the overlay, unlock it in Settings, drag it into place and lock it again.</p></div></div></section>
+<section class="wrap split" id="faq"><h2>Common questions</h2><div>
+<details><summary>What does the recorder capture?</summary><p>It reads game traffic locally to identify pickups, kills and loot conditions. Raw diagnostic recording is off by default. The tracker can briefly sample the game screen at startup to read the loot-scroll timer.</p></details>
+<details><summary>Where does my data go?</summary><p>History and settings stay on your computer. The app contacts external services for updates, prices and item information. Garmoth uploads are optional and require your confirmation.</p><p>Windows uses <code>%LOCALAPPDATA%\LootTracker</code>. Linux uses <code>$XDG_DATA_HOME/loot-tracker</code>, usually <code>~/.local/share/loot-tracker</code>.</p></details>
+<details><summary>How do I update?</summary><p>From version 1.0.3, the app checks on startup. You can also open Settings → Software updates → Check for updates. Stop your active session before choosing Update and restart. The updater verifies the signed manifest and downloaded file.</p></details>
+<details><summary>Can I upload a session to Garmoth?</summary><p>Save your Garmoth API key in Settings. In History, select Upload beside a supported session. Review the included items, class, specialization and drop rate before confirming.</p></details>
+</div></section></main>
+<footer><div class="wrap"><span>Independent project. Unaffiliated with Pearl Abyss or Garmoth.</span><a href="https://github.com/cross-bdo/loot-tracker-releases#runtime-components">GitHub &amp; licenses ↗</a></div></footer>
+</body></html>

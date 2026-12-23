@@ -2,6 +2,8 @@
 
 Personal Black Desert grind history, loot, silver and event analysis.
 
+[Visit the Loot Tracker website](https://cross-bdo.github.io/loot-tracker-releases/) for downloads, a dashboard preview and setup instructions.
+
 ## Download
 
 - [Windows x64 · LootTracker.exe](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe) — save in a writable folder and double-click. Windows asks for approval to start the capture helper. This build has no Windows publisher certificate.
@@ -20,3 +22,4 @@ Optional **History → completed session → Garmoth…** lets you review suppor
 ## Runtime components
 
 These builds use dynamically loaded [Qt 6.9.3](https://download.qt.io/archive/qt/6.9/6.9.3/single/) libraries ([LGPLv3](https://www.gnu.org/licenses/lgpl-3.0.html), [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html)), [Python](https://docs.python.org/3/license.html), [PyInstaller](https://pyinstaller.org/en/stable/license.html), [NumPy](https://numpy.org/doc/stable/license.html), [Pillow](https://pillow.readthedocs.io/en/stable/about.html#license), [cryptography](https://cryptography.io/en/latest/), [MSS](https://github.com/BoboTiG/python-mss) and platform-specific dependencies. Their respective licenses apply.
+

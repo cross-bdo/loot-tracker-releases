@@ -1,0 +1,76 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#ffda8c;--line:#292b3d;--muted:#b7b9cd}
+body{margin:0;background:#090a12;color:#f8f6ff;font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+.wrap,nav{width:min(1120px,88%);margin:auto}
+nav,.brand,.button,.caption,footer div,.downloads{display:flex;align-items:center}
+nav{height:80px;gap:34px;font-size:15px;font-weight:550;color:#dbdbe9}
+header{border-bottom:1px solid #ffffff14}
+.brand{margin-right:auto;gap:12px;font-size:21px;letter-spacing:-.7px;color:white;font-weight:700}
+.brand img{border-radius:9px}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover{color:var(--gold)}
+:focus-visible{outline:3px solid #70ebd5;outline-offset:4px}
+.hero{background:linear-gradient(0deg,#090a12,transparent 35%),linear-gradient(90deg,#090a12ea 0%,#090a12b8 30%,transparent 67%),url(horizon.png) 88% top/cover no-repeat}
+.hero .wrap{padding:clamp(72px,7vw,125px) 0 110px}
+p,h1,h2,h3{margin:0}
+.label{display:flex;align-items:center;gap:14px;color:var(--gold);font-size:12px;letter-spacing:2.5px;font-weight:700;text-transform:uppercase}
+.label:before{content:"";width:32px;height:1px;background:var(--gold)}
+h1{font:normal clamp(52px,6.6vw,99px)/1.08 Georgia,serif;letter-spacing:-.055em;margin:19px 0}
+em{color:var(--gold)}
+.intro{font-size:clamp(17px,1.44vw,21px);line-height:1.55;color:#e3e1f1;max-width:26em;text-wrap:pretty}
+.downloads{gap:12px;margin:32px 0 13px}
+.button{gap:12px;justify-content:center;padding:0 23px;min-height:54px;background:var(--gold);color:#211708;border:1px solid transparent;border-radius:9px;font-weight:650}
+.button:hover{background:#ffebb9;color:#17111c}
+.linux{color:white;border-color:#ffffff54;background:#171727d9}
+.linux:hover{color:white;background:#323247}
+svg{fill:currentColor;width:19px;height:19px}
+small,.sample,footer{font-size:14px;color:var(--muted)}
+small span{margin:0 7px}
+.caption,footer div{justify-content:space-between}
+.caption{margin-bottom:20px}
+h2{font-size:clamp(28px,3vw,40px);line-height:1.18;letter-spacing:-.04em;font-weight:600}
+.caption h2{font-size:26px}
+.caption a,footer a{color:var(--gold);font-size:14px}
+.screen{display:block;width:100%;height:auto;border-radius:15px;border:1px solid #393d56;box-shadow:0 18px 65px #0005}
+.sample{margin-top:11px;text-align:center}
+.features,.split{display:grid;gap:5%;padding:72px 0 90px}
+.features{grid-template-columns:repeat(3,1fr)}
+h3{font-size:21px;font-weight:600;letter-spacing:-.5px}
+article h3:before{content:"";background:var(--gold);display:block;height:2px;width:32px;margin-bottom:16px}
+article p,.split p:not(.label){color:var(--muted);margin:10px 0 0}
+.split{grid-template-columns:40% 55%}
+.split>div{min-width:0}
+.split .label{margin-bottom:18px}
+p+h3{margin-top:30px}
+#setup{background:#10111e;border-block:1px solid var(--line)}
+code,pre{font:14px/1.6 Consolas,monospace;color:#e6def9;overflow-wrap:anywhere}
+pre{background:#090a12;border:1px solid var(--line);border-radius:8px;padding:14px;white-space:pre-wrap}
+details{border-bottom:1px solid var(--line);padding:19px 0}
+details:first-child{padding-top:0}
+summary{cursor:pointer;list-style:none;font-size:18px;font-weight:550}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--gold)}
+details[open] summary:after{content:"−"}
+footer{border-top:1px solid var(--line);padding:28px 0}
+@media(max-width:850px){
+.wide{display:none}
+.features,.split{grid-template-columns:1fr;gap:32px;padding:50px 0}
+.hero{background-image:linear-gradient(0deg,#090a12 2%,#090a12ee 46%,transparent 90%),url(horizon.png);background-size:cover,auto 65%;background-position:center,100% top;background-repeat:no-repeat}
+.hero .wrap{padding:190px 0 65px}
+footer div{align-items:flex-start;flex-direction:column;gap:10px}
+nav{height:66px;gap:18px;font-size:14px}
+.brand{font-size:17px;gap:7px}
+.brand img{width:30px;height:30px}
+}
+@media(max-width:520px){
+h1{font-size:12vw}
+.downloads{align-items:stretch;gap:8px}
+.button{font-size:14px;padding:0 11px;gap:8px;line-height:1.3}
+.button:first-child{flex:1}
+.linux svg{display:none}
+small{font-size:13px}
+.caption h2{font-size:22px}
+.screen{border-radius:7px}
+}
+@media(max-width:365px){nav a[href="#setup"]{display:none}.downloads{flex-direction:column}}
+
