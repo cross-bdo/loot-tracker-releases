@@ -1,27 +1,34 @@
 # Loot Tracker
 
-Track Black Desert grind sessions, boss drops, combat XP, silver and zone events.
+Follow your Black Desert grind, compare silver per hour and see which bosses dropped your loot. No tracker account is required.
 
-[Visit the Loot Tracker website](https://cross-bdo.github.io/loot-tracker-releases/) for downloads, sample Live session and Bosses screens, and setup instructions.
+[See the dashboard and setup guide](https://cross-bdo.github.io/loot-tracker-releases/) · [All releases](https://github.com/cross-bdo/loot-tracker-releases/releases)
 
 ## Download
 
-- [Windows x64 · LootTracker.exe](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe) — save in a writable folder and double-click. Approve the one-time installation of the recorder service. This build has no Windows publisher certificate.
-- [Linux x86-64 · LootTracker-linux-x86_64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64) — save locally, allow execution in file properties or run `chmod +x LootTracker-linux-x86_64`, then open it. Built on Ubuntu 24.04 for Black Desert under Proton or Wine. A graphical desktop with X11 or XWayland, standard graphics libraries, pkexec and setcap are needed. Approve capture on first use and when prompted after a recorder update. The Linux overlay requires the separate Omarchy plugin.
+[Version 1.0.16](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.16) brings smaller downloads and faster startup after the first launch. Keep the downloaded file in a folder where you can save changes and open it each time you play.
 
-[All versions and release notes](https://github.com/cross-bdo/loot-tracker-releases/releases). No Python, Go or Qt development kit is needed.
+- **[Windows x64 · 81 MB](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** — Double-click `LootTracker.exe`. Windows may show an unknown publisher warning because the app is unsigned. Approve the one-time administrator prompt to install the recorder. The dashboard opens while the recorder connects.
+- **[Linux x86-64 · 113 MB](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** — Allow execution in file properties or run `chmod +x LootTracker-linux-x86_64`. Open the file and approve the recorder permission. Linux may ask again after a recorder update. Use Proton or Wine for Black Desert. You’ll need X11 or XWayland, standard graphics libraries, `pkexec` and `setcap`. Only the overlay requires the separate Omarchy plugin.
 
-## Using the app
+## Start tracking
 
-You can open Loot Tracker before starting the game. A recognized trash pickup starts a grind session. In **Live session**, follow your pace or resume the latest stopped run. **Bosses** records direct loot from recognized bosses separately, even outside a grind session. Vell, Garmoth and unknown bosses are excluded.
+You can open Loot Tracker before starting the game. Your first recognized trash pickup starts a grind session. In **Live session**, follow your pace, XP and Agris or resume the latest stopped run. **Bosses** saves direct drops separately, even outside a grind session. Vell, Garmoth and unrecognized bosses are excluded.
 
-The app checks for updates on startup. You can also use **Settings → Software updates**. During a run, choose **Update after session** and leave the tracker open until the session ends. **Update and restart now** saves your session, but you could miss pickups during reconnection. The updater verifies the signed version manifest and file hash before replacing the app.
+## Update without interrupting a grind
 
-History and preferences stay on your computer under `%LOCALAPPDATA%\LootTracker` or `$XDG_DATA_HOME/loot-tracker` (normally `~/.local/share/loot-tracker`). The recorder processes game traffic locally. Raw diagnostic logging is disabled by default. Item metadata and pricing lookups use external services.
+Loot Tracker checks on startup. You can also use **Settings → Software updates**. From 1.0.16 onward, tracking continues while the next update gets ready. A brief restart is still required. Your history and settings carry over.
 
-For optional Garmoth uploads, save your API key in **Settings → Garmoth uploads**. In **History**, select **Upload** beside a supported session. Review the items, silver, class, specialization and drop rate. Only click **Upload session** if you want to send the displayed session data and your API key to Garmoth. **Reupload** in completed session details creates a separate entry on Garmoth. The integration uses a community-documented endpoint and may change. It is independent of Garmoth and Pearl Abyss.
+Choose **Update after session** and leave the tracker open until the session ends. Pausing keeps the update on hold. **Update and restart now** saves your session, but you could miss pickups during reconnection.
 
-## Runtime components
+## Permissions and privacy
 
-These builds use dynamically loaded [Qt 6.9.3](https://download.qt.io/archive/qt/6.9/6.9.3/single/) libraries ([LGPLv3](https://www.gnu.org/licenses/lgpl-3.0.html), [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html)), [Python](https://docs.python.org/3/license.html), [PyInstaller](https://pyinstaller.org/en/stable/license.html), [NumPy](https://numpy.org/doc/stable/license.html), [Pillow](https://pillow.readthedocs.io/en/stable/about.html#license), [cryptography](https://cryptography.io/en/latest/), [MSS](https://github.com/BoboTiG/python-mss) and platform-specific dependencies. Their respective licenses apply.
+Loot Tracker reads Black Desert network traffic on your computer to detect drops, kills, combat XP and loot conditions. On Windows, it may briefly read the game screen at startup to check the loot-scroll timer. It contacts external services for updates, prices and item information.
 
+History and settings stay on your computer under `%LOCALAPPDATA%\LootTracker` on Windows or `$XDG_DATA_HOME/loot-tracker` on Linux (usually `~/.local/share/loot-tracker`).
+
+## Optional Garmoth uploads
+
+Save your Garmoth API key in **Settings → Garmoth uploads**. In **History**, choose **Upload** beside a supported session and review the items, silver, class, specialization and drop rate. **Upload session** sends the displayed session data and your API key to Garmoth. **Reupload** in completed session details creates a separate entry. Remove the old entry on Garmoth first to avoid duplicates.
+
+Independent project. Unaffiliated with Pearl Abyss or Garmoth. [Third-party licenses](THIRD-PARTY.md)
