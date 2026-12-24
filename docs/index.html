@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Loot Tracker — Black Desert Online grind tracker for Windows and Linux</title>
-<meta name="description" content="Track boss drops, grind sessions, silver per hour and Agris in Black Desert Online. Download Loot Tracker for Windows or Linux.">
+<meta name="description" content="Track fishing sessions, boss drops, grind sessions, silver per hour and Agris in Black Desert Online. Download Loot Tracker for Windows or Linux.">
 <meta name="theme-color" content="#090a12">
 <link rel="icon" href="LootTracker.png">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <header><nav aria-label="Main"><a class="brand" href="./"><img src="LootTracker.png" width="38" height="38" alt="">Loot Tracker</a>
-<a class="wide" href="#preview">Dashboard</a><a class="wide" href="#bosses">Bosses</a><a href="#setup">Setup</a><a class="wide" href="#faq">FAQ</a>
+<a class="wide" href="#preview">Dashboard</a><a class="wide" href="#fishing">Fishing</a><a class="wide" href="#bosses">Bosses</a><a href="#setup">Setup</a><a class="wide" href="#faq">FAQ</a>
 <a href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest">Releases ↗</a></nav></header>
 <main>
 <section class="hero"><div class="wrap">
@@ -23,7 +23,7 @@
 <a class="button linux" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64"><svg aria-hidden="true" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Linux</a>
 </div>
 <small>64-bit desktop app <span>·</span> No tracker account required</small>
-<p class="news"><a href="#setup">1.0.17 · Tracking restored after the December 24 patch ↓</a></p>
+<p class="news"><a href="#fishing">New in 1.0.18 · Track fishing sessions ↓</a></p>
 </div></section>
 <section class="wrap preview" id="preview">
 <div class="caption"><h2>Live session</h2><a href="session.png">View full size ↗</a></div>
@@ -34,6 +34,14 @@
 <article><h3>See what paid off</h3><p>Open the pickup timeline to see which monsters dropped your loot and how much Agris each kill cost, where known. Session insights shows the share of trash from random events.</p></article>
 <article><h3>Compare runs fairly</h3><p>In Zone insights, Efficiency progress compares complete runs with at least 30 active minutes and enough data to estimate trash per hour with Agris off and a level-two loot scroll.</p></article>
 </div></section>
+<section class="wrap split" id="fishing">
+<div><p class="label">New in 1.0.18</p><h2>See what you kept</h2>
+<p>Open <strong>Fishing</strong> to compare fish kept, bonus rewards and XP gained across sessions. Select a row to see each item and quantity. Velia appears by name. Other origins may show a region number.</p>
+<p>Automatically discarded fish keep the session active without increasing your kept count. Sessions end after four minutes without a catch. Adjust the timer in <strong>Settings → Automatic sessions</strong>. Changes save automatically.</p>
+<p><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.18">Read the release notes ↗</a></p></div>
+<div><a href="fishing.png"><img class="screen" src="fishing.png" alt="Fishing dashboard comparing six sample Velia sessions by kept fish, bonuses and XP gained" loading="lazy" width="1200" height="780"></a>
+<p class="sample">Sample fishing sessions · <a href="fishing.png">View full size ↗</a></p></div>
+</section>
 <section class="wrap split" id="bosses">
 <div><p class="label">Boss history</p><h2>See what each boss dropped</h2>
 <p>Loot Tracker saves direct drops from recognized bosses separately, even when you have no grind session open.</p>
@@ -42,11 +50,7 @@
 <div><a href="bosses.png"><img class="screen" src="bosses.png" alt="Bosses dashboard showing eight sample encounters, their categories, item counts and silver values" loading="lazy" width="1200" height="780"></a>
 <p class="sample">Sample encounters · <a href="bosses.png">View full size ↗</a></p></div>
 </section>
-<section id="setup"><div class="wrap split"><div><p class="label">Version 1.0.17</p><h2>Update before your next grind</h2>
-<p>Open <strong>Settings → Software updates</strong> to restore tracking after the December 24 game patch. Loot Tracker recognizes drops, kills, combat XP, Agris and loot scroll changes again.</p>
-<p>Zone events such as Ibedor and its Spacetime Debris wave now register consistently. Your history and settings carry over, but missed events won’t be added automatically.</p>
-<p><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.17">Read the release notes ↗</a></p>
-<h3>First time here?</h3>
+<section id="setup"><div class="wrap split"><div><p class="label">Getting started</p><h2>Before your first run</h2>
 <p>Download one file for your platform and keep it in a folder where you can save changes. Use that file each time you open Loot Tracker.</p>
 <p>The first launch can take a little longer. On Windows, the dashboard opens while the recorder connects.</p></div>
 <div><h3>Windows x64 · 81 MB</h3><p>Double-click <code>LootTracker.exe</code>. Windows may show an unknown publisher warning because the app is unsigned. Approve the one-time administrator prompt to install the recorder.</p>
@@ -57,7 +61,8 @@
 <h3>In Black Desert</h3><p>Your first recognized trash pickup starts a grind session automatically. Open Live session to follow it, or Bosses to review recognized boss drops. After stopping, choose Resume to continue your last run or New session to start fresh.</p>
 <h3>On-screen panels</h3><p>Windows includes the overlay. On Linux the overlay needs the separate Omarchy plugin. The dashboard and tracking work without it.</p><p>In Settings → Game overlay, choose which panels to show. Turn on <strong>Unlock to move</strong> to position loot and XP independently, even between sessions. Lock them again when done. Hidden panels still track data.</p></div></div></section>
 <section class="wrap split" id="faq"><h2>Common questions</h2><div>
-<details><summary>Why does the recorder need permission?</summary><p>Loot Tracker reads Black Desert network traffic on your computer to detect pickups, kills, combat XP and loot conditions. On Windows, it may briefly read the game screen at startup to check the loot-scroll timer. On Linux, scroll status may stay blank until the game sends an update.</p></details>
+<details><summary>Why does the recorder need permission?</summary><p>Loot Tracker reads Black Desert network traffic on your computer to detect pickups, catches, kills, combat XP and loot conditions. On Windows, it may briefly read the game screen at startup to check the loot-scroll timer.</p></details>
+<details><summary>Why is my loot scroll level blank?</summary><p>If your scroll was already running, the tracker may need two timer readings to identify the level. Once it does, it can also fill in earlier drops from the same connection.</p></details>
 <details><summary>Where does my data go?</summary><p>History and settings stay on your computer. The app contacts external services for updates, prices and item information. Garmoth uploads are optional and require your confirmation.</p><p>Windows uses <code>%LOCALAPPDATA%\LootTracker</code>. Linux uses <code>$XDG_DATA_HOME/loot-tracker</code>, usually <code>~/.local/share/loot-tracker</code>.</p></details>
 <details><summary>How do I update?</summary><p>Loot Tracker checks on startup. You can also open Settings → Software updates → Check for updates. From 1.0.16 onward, you can keep tracking while the next update gets ready. A brief restart is still required. Your history and settings carry over.</p><p>To avoid missing drops, choose <strong>Update after session</strong> and leave the tracker open until the session ends. Pausing keeps the update on hold. <strong>Update and restart now</strong> saves your run, but you may miss drops while the recorder reconnects.</p></details>
 <details><summary>Can I upload a session to Garmoth?</summary><p>Copy your API key from Garmoth Account Settings and save it under Settings → Garmoth uploads. In History, choose Upload beside a supported session. Review the items, class, specialization and drop rate before confirming.</p><p>Reupload is available in completed session details. It creates a new Garmoth entry, so remove the previous one on Garmoth if you want to avoid duplicates.</p></details>

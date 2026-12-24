@@ -1,12 +1,16 @@
 # Loot Tracker
 
-Follow your Black Desert grind, compare silver per hour and see which bosses dropped your loot. No tracker account is required.
+Follow your Black Desert grind, compare silver per hour, review fishing sessions and see which bosses dropped your loot. No tracker account is required.
 
 [See the dashboard and setup guide](https://cross-bdo.github.io/loot-tracker-releases/) · [All releases](https://github.com/cross-bdo/loot-tracker-releases/releases)
 
-## Update before your next grind
+## New in [1.0.18](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.18)
 
-Open **Settings → Software updates** to install [1.0.17](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.17). It restores tracking for loot, kills, combat XP, Agris and loot scroll changes after the December 24 game patch. Zone events such as Ibedor and its Spacetime Debris wave now register consistently. Your history and settings carry over, but missed events won’t be added automatically.
+Open [Fishing](https://cross-bdo.github.io/loot-tracker-releases/#fishing) to see kept fish, separate bonus rewards and XP gained. Select a session for its catch breakdown. Velia appears by name. Other locations may show a region number.
+
+Automatically discarded fish keep the session active without increasing your kept count. Sessions end after four minutes without a catch. Change the timer under **Settings → Automatic sessions**. Changes save automatically.
+
+If a loot scroll is already running, the tracker can identify its level from two timer readings and apply it to earlier drops from the same connection.
 
 ## Download
 

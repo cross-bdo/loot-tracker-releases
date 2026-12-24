@@ -56,6 +56,7 @@ summary::-webkit-details-marker{display:none}
 summary:after{content:"+";float:right;color:var(--gold)}
 details[open] summary:after{content:"−"}
 footer{border-top:1px solid var(--line);padding:28px 0}
+@media(min-width:851px) and (max-width:980px){nav{gap:16px}}
 @media(max-width:850px){
 .wide{display:none}
 .features,.split{grid-template-columns:1fr;gap:32px;padding:50px 0}
