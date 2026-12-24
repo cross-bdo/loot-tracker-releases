@@ -22,17 +22,17 @@
 <a class="button" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M1 3 8.5 2v7H1zm9-1.2L19 .5V9h-9zM1 10.5h7.5V18L1 17zm9 0h9v9l-9-1.3z"/></svg>Download for Windows</a>
 <a class="button linux" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64"><svg aria-hidden="true" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Linux</a>
 </div>
-<small>64-bit desktop app <span>·</span> No account required</small>
+<small>64-bit desktop app <span>·</span> No tracker account required</small>
 <p class="news"><a href="#bosses">New in 1.0.15 · Explore boss history ↓</a></p>
 </div></section>
 <section class="wrap preview" id="preview">
 <div class="caption"><h2>Live session</h2><a href="session.png">View full size ↗</a></div>
-<a href="session.png"><img class="screen" src="session.png" alt="Example Event Horizon session showing the hourly pace chart, loot breakdown, Agris balance and zone events" width="1360" height="850"></a>
+<a href="session.png"><img class="screen" src="session.png" alt="Live Event Horizon session with hourly rates, XP gained, Agris usage, a pace chart, item values and zone events" width="1200" height="780"></a>
 <p class="sample">Sample session · Event Horizon</p>
 <div class="features">
-<article><h3>Follow your pace</h3><p>Keep the overlay over the game. Your first recognized trash pickup starts the timer, and breaks are excluded from your hourly rates.</p></article>
-<article><h3>See what paid off</h3><p>Open the pickup timeline to see which monsters dropped your loot. Check how much trash came from random events and how much Agris you spent.</p></article>
-<article><h3>Compare runs fairly</h3><p>Zone insights estimates your pace with Agris off and a level-two loot scroll. Compare full runs of at least 30 active minutes on the same basis.</p></article>
+<article><h3>Follow your pace</h3><p>Track kills, trash and silver per active hour alongside XP gained. Switch the chart between trash and silver, or set a 5, 15 or 30-minute silver window in Settings.</p></article>
+<article><h3>See what paid off</h3><p>Open the pickup timeline to see which monsters dropped your loot and how much Agris each kill cost, where known. Session insights shows the share of trash from random events.</p></article>
+<article><h3>Compare runs fairly</h3><p>In Zone insights, Efficiency progress compares complete runs with at least 30 active minutes and enough data to estimate trash per hour with Agris off and a level-two loot scroll.</p></article>
 </div></section>
 <section class="wrap split" id="bosses">
 <div><p class="label">New in 1.0.15</p><h2>See what each boss dropped</h2>
@@ -48,13 +48,14 @@
 <p>You can open the tracker before starting Black Desert. Enable <strong>Start with Windows</strong> in Settings to launch it in the system tray at sign-in.</p>
 <h3>Linux x86-64</h3><p>Allow execution in file properties or run the command below in your download folder. Open the file and approve the recorder permission.</p>
 <pre>chmod +x LootTracker-linux-x86_64</pre>
-<p>Built on Ubuntu 24.04. Requires X11 or XWayland, standard graphics libraries, <code>pkexec</code> and <code>setcap</code>.</p>
-<h3>In Black Desert</h3><p>Check Live session for your first grind drops or Bosses for recognized boss loot. If your desktop supports the overlay, unlock it in Settings, drag the loot and XP panels into place and lock it again.</p></div></div></section>
+<p>Built on Ubuntu 24.04 for Black Desert running under Proton or Wine. Use a graphical desktop with X11 or XWayland, standard graphics libraries, <code>pkexec</code> and <code>setcap</code>. A new recorder build may require approval again.</p>
+<h3>In Black Desert</h3><p>Your first recognized trash pickup starts a grind session automatically. Open Live session to follow it, or Bosses to review recognized boss drops. After stopping, choose Resume to continue your last run or New session to start fresh.</p>
+<h3>On-screen panels</h3><p>Windows includes the overlay. On Linux the overlay needs the separate Omarchy plugin. The dashboard and tracking work without it.</p><p>In Settings → Game overlay, choose which panels to show. Turn on <strong>Unlock to move</strong> to position loot and XP independently, even between sessions. Lock them again when done. Hidden panels still track data.</p></div></div></section>
 <section class="wrap split" id="faq"><h2>Common questions</h2><div>
-<details><summary>What does the recorder capture?</summary><p>It reads game traffic locally to identify pickups, kills and loot conditions. Raw diagnostic recording is off by default. The tracker can briefly sample the game screen at startup to read the loot-scroll timer.</p></details>
+<details><summary>What does the recorder capture?</summary><p>It reads game traffic locally to identify pickups, kills, combat XP and loot conditions. Raw diagnostic recording is off by default. On Windows, the tracker can briefly sample the game screen at startup to read the loot-scroll timer. Linux relies on game traffic for scroll updates.</p></details>
 <details><summary>Where does my data go?</summary><p>History and settings stay on your computer. The app contacts external services for updates, prices and item information. Garmoth uploads are optional and require your confirmation.</p><p>Windows uses <code>%LOCALAPPDATA%\LootTracker</code>. Linux uses <code>$XDG_DATA_HOME/loot-tracker</code>, usually <code>~/.local/share/loot-tracker</code>.</p></details>
 <details><summary>How do I update?</summary><p>Loot Tracker checks on startup. You can also open Settings → Software updates → Check for updates. The updater verifies the signed manifest and downloaded file.</p><p>While grinding, choose <strong>Update after session</strong> and leave the tracker open until the session ends. Pausing keeps the update on hold. <strong>Update and restart now</strong> saves your run, but you may miss drops while the recorder reconnects.</p></details>
-<details><summary>Can I upload a session to Garmoth?</summary><p>Save your Garmoth API key in Settings. In History, select Upload beside a supported session. Review the included items, class, specialization and drop rate before confirming.</p></details>
+<details><summary>Can I upload a session to Garmoth?</summary><p>Copy your API key from Garmoth Account Settings and save it under Settings → Garmoth uploads. In History, choose Upload beside a supported session. Review the items, class, specialization and drop rate before confirming.</p><p>Reupload is available in completed session details. It creates a new Garmoth entry, so remove the previous one on Garmoth if you want to avoid duplicates.</p></details>
 </div></section></main>
 <footer><div class="wrap"><span>Independent project. Unaffiliated with Pearl Abyss or Garmoth.</span><a href="https://github.com/cross-bdo/loot-tracker-releases#runtime-components">GitHub &amp; licenses ↗</a></div></footer>
 </body></html>
