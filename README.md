@@ -4,13 +4,17 @@ Follow your Black Desert grind, compare silver per hour, review fishing sessions
 
 [See the dashboard and setup guide](https://cross-bdo.github.io/loot-tracker-releases/) · [All releases](https://github.com/cross-bdo/loot-tracker-releases/releases)
 
-## New in [1.0.18](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.18)
+## New in [1.0.19](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.19)
 
-Open [Fishing](https://cross-bdo.github.io/loot-tracker-releases/#fishing) to see kept fish, separate bonus rewards and XP gained. Select a session for its catch breakdown. Velia appears by name. Other locations may show a region number.
+[Compare fishing sessions](https://cross-bdo.github.io/loot-tracker-releases/#fishing) by estimated turn-in silver. Open a session to see the value of each catch alongside your bonus rewards and XP.
 
-Automatically discarded fish keep the session active without increasing your kept count. Sessions end after four minutes without a catch. Change the timer under **Settings → Automatic sessions**. Changes save automatically.
+1. Choose **Turn-in areas**. Velia is recognized automatically. For other origins, you may need to select the area yourself.
+2. Compare distance bonuses and select **Set default** beside a destination. Each fishing area can have its own default.
+3. Set your Trading level in **Settings → Fishing bargain** to include a successful bargain. Estimates assume 100% freshness and price. Actual payouts may vary.
 
-If a loot scroll is already running, the tracker can identify its level from two timer readings and apply it to earlier drops from the same connection.
+Fishing sessions now end after 30 minutes without a catch by default. Change the timer under **Settings → Automatic sessions**. Automatically discarded fish keep the session active without increasing the kept count.
+
+This release also improves tracking for shared kills and pickups containing several items, including boss rewards.
 
 ## Download
 
@@ -21,7 +25,7 @@ Keep the downloaded file in a folder where you can save changes and open it each
 
 ## Start tracking
 
-You can open Loot Tracker before starting the game. Your first recognized trash pickup starts a grind session. In **Live session**, follow your pace, XP and Agris or resume the latest stopped run. **Bosses** saves direct drops separately, even outside a grind session. Vell, Garmoth and unrecognized bosses are excluded.
+You can open Loot Tracker before starting the game. Your first recognized trash pickup starts a grind session. In **Live session**, follow your pace, XP and Agris or resume the latest stopped run. **Bosses** saves recognized boss rewards separately, even outside a grind session. Vell, Garmoth and unrecognized bosses are excluded.
 
 ## Update without interrupting a grind
 
@@ -31,7 +35,7 @@ Choose **Update after session** and leave the tracker open until the session end
 
 ## Permissions and privacy
 
-Loot Tracker reads Black Desert network traffic on your computer to detect drops, kills, combat XP and loot conditions. On Windows, it may briefly read the game screen at startup to check the loot-scroll timer. It contacts external services for updates, prices and item information.
+Loot Tracker reads Black Desert network traffic on your computer to detect drops, catches, kills, combat XP and loot conditions. On Windows, it may briefly read the game screen at startup to check the loot-scroll timer. It contacts external services for updates, prices and item information.
 
 History and settings stay on your computer under `%LOCALAPPDATA%\LootTracker` on Windows or `$XDG_DATA_HOME/loot-tracker` on Linux (usually `~/.local/share/loot-tracker`).
 

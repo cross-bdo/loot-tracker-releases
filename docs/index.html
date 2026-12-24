@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Loot Tracker — Black Desert Online grind tracker for Windows and Linux</title>
-<meta name="description" content="Track fishing sessions, boss drops, grind sessions, silver per hour and Agris in Black Desert Online. Download Loot Tracker for Windows or Linux.">
+<meta name="description" content="Compare fish turn-in values and track boss drops, grind sessions, silver per hour and Agris in Black Desert Online. Download Loot Tracker for Windows or Linux.">
 <meta name="theme-color" content="#090a12">
 <link rel="icon" href="LootTracker.png">
 <link rel="stylesheet" href="site.css">
@@ -23,7 +23,7 @@
 <a class="button linux" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64"><svg aria-hidden="true" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Linux</a>
 </div>
 <small>64-bit desktop app <span>·</span> No tracker account required</small>
-<p class="news"><a href="#fishing">New in 1.0.18 · Track fishing sessions ↓</a></p>
+<p class="news"><a href="#fishing">New in 1.0.19 · Compare fish turn-in values ↓</a></p>
 </div></section>
 <section class="wrap preview" id="preview">
 <div class="caption"><h2>Live session</h2><a href="session.png">View full size ↗</a></div>
@@ -35,16 +35,16 @@
 <article><h3>Compare runs fairly</h3><p>In Zone insights, Efficiency progress compares complete runs with at least 30 active minutes and enough data to estimate trash per hour with Agris off and a level-two loot scroll.</p></article>
 </div></section>
 <section class="wrap split" id="fishing">
-<div><p class="label">New in 1.0.18</p><h2>See what you kept</h2>
-<p>Open <strong>Fishing</strong> to compare fish kept, bonus rewards and XP gained across sessions. Select a row to see each item and quantity. Velia appears by name. Other origins may show a region number.</p>
-<p>Automatically discarded fish keep the session active without increasing your kept count. Sessions end after four minutes without a catch. Adjust the timer in <strong>Settings → Automatic sessions</strong>. Changes save automatically.</p>
-<p><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.18">Read the release notes ↗</a></p></div>
-<div><a href="fishing.png"><img class="screen" src="fishing.png" alt="Fishing dashboard comparing six sample Velia sessions by kept fish, bonuses and XP gained" loading="lazy" width="1200" height="780"></a>
-<p class="sample">Sample fishing sessions · <a href="fishing.png">View full size ↗</a></p></div>
+<div><p class="label">New in 1.0.19</p><h2>Where should you sell your catch?</h2>
+<p>Open a <strong>Fishing</strong> session and choose <strong>Turn-in areas</strong> to compare distance bonuses. Select a destination to save it for that fishing area. Velia is recognized automatically. For other origins, you may need to choose the area yourself.</p>
+<p>Select your Trading level in <strong>Settings → Fishing bargain</strong> to include a successful bargain. Estimates assume 100% freshness and price. Your payout may differ.</p>
+<p><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.19">Read the release notes ↗</a></p></div>
+<div><a href="fishing.png"><img class="screen" src="fishing.png" alt="Six Velia fishing sessions sorted by estimated turn-in silver, with base values, kept fish, bonuses and XP" loading="lazy" width="1200" height="780"></a>
+<p class="sample">Sample fishing sessions · Velia to Bukpo · <a href="fishing.png">View full size ↗</a></p></div>
 </section>
 <section class="wrap split" id="bosses">
 <div><p class="label">Boss history</p><h2>See what each boss dropped</h2>
-<p>Loot Tracker saves direct drops from recognized bosses separately, even when you have no grind session open.</p>
+<p>Loot Tracker saves rewards from recognized bosses separately, even outside a grind. This update improves tracking when you share a kill or pick up several items at once.</p>
 <p>Filter encounters by Dark Rift, Land of the Morning Light, mainland world bosses, field bosses or guild raids. Open a row to see the items, quantities and estimated silver value.</p>
 <p>Vell, Garmoth and unrecognized bosses are excluded.</p></div>
 <div><a href="bosses.png"><img class="screen" src="bosses.png" alt="Bosses dashboard showing eight sample encounters, their categories, item counts and silver values" loading="lazy" width="1200" height="780"></a>
@@ -61,6 +61,7 @@
 <h3>In Black Desert</h3><p>Your first recognized trash pickup starts a grind session automatically. Open Live session to follow it, or Bosses to review recognized boss drops. After stopping, choose Resume to continue your last run or New session to start fresh.</p>
 <h3>On-screen panels</h3><p>Windows includes the overlay. On Linux the overlay needs the separate Omarchy plugin. The dashboard and tracking work without it.</p><p>In Settings → Game overlay, choose which panels to show. Turn on <strong>Unlock to move</strong> to position loot and XP independently, even between sessions. Lock them again when done. Hidden panels still track data.</p></div></div></section>
 <section class="wrap split" id="faq"><h2>Common questions</h2><div>
+<details><summary>When does a fishing session end?</summary><p>By default, a session ends after 30 minutes without a catch. Adjust this under <strong>Settings → Automatic sessions</strong>. Automatically discarded fish keep the session active. Only kept fish count toward the estimated value. Bonus rewards and XP appear separately.</p></details>
 <details><summary>Why does the recorder need permission?</summary><p>Loot Tracker reads Black Desert network traffic on your computer to detect pickups, catches, kills, combat XP and loot conditions. On Windows, it may briefly read the game screen at startup to check the loot-scroll timer.</p></details>
 <details><summary>Why is my loot scroll level blank?</summary><p>If your scroll was already running, the tracker may need two timer readings to identify the level. Once it does, it can also fill in earlier drops from the same connection.</p></details>
 <details><summary>Where does my data go?</summary><p>History and settings stay on your computer. The app contacts external services for updates, prices and item information. Garmoth uploads are optional and require your confirmation.</p><p>Windows uses <code>%LOCALAPPDATA%\LootTracker</code>. Linux uses <code>$XDG_DATA_HOME/loot-tracker</code>, usually <code>~/.local/share/loot-tracker</code>.</p></details>
