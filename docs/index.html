@@ -6,29 +6,40 @@
 <title>Loot Tracker — Black Desert Online grind tracker for Windows and Linux</title>
 <meta name="description" content="Compare fish turn-in values and track boss drops, grind sessions, silver per hour and Agris in Black Desert Online. Download Loot Tracker for Windows or Linux.">
 <meta name="theme-color" content="#090a12">
-<link rel="icon" href="LootTracker.png">
+<link rel="canonical" href="https://cross-bdo.github.io/loot-tracker-releases/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cross-bdo.github.io/loot-tracker-releases/">
+<meta property="og:title" content="Loot Tracker for Black Desert Online">
+<meta property="og:description" content="Review grind sessions, compare fish prices and see what each boss dropped. Available on Windows and Linux.">
+<meta property="og:image" content="https://cross-bdo.github.io/loot-tracker-releases/session.png">
+<meta property="og:image:alt" content="Loot Tracker dashboard with session earnings and a live pace chart">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="app-icon.png">
 <link rel="stylesheet" href="site.css">
+<script src="gallery.js" defer></script>
 </head>
 <body>
-<header><nav aria-label="Main"><a class="brand" href="./"><img src="LootTracker.png" width="38" height="38" alt="">Loot Tracker</a>
-<a class="wide" href="#preview">Dashboard</a><a class="wide" href="#fishing">Fishing</a><a class="wide" href="#bosses">Bosses</a><a href="#setup">Setup</a><a class="wide" href="#faq">FAQ</a>
+<a class="skip" href="#preview">Skip to screenshots</a>
+<header><nav aria-label="Main"><a class="brand" href="./"><img src="app-icon.png" width="38" height="38" alt="">Loot Tracker</a>
+<div class="sections"><a href="#preview">Dashboard</a><a href="#fishing">Fishing</a><a href="#bosses">Bosses</a><a href="#setup">Setup</a><a href="#faq">FAQ</a></div>
 <a href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest">Releases ↗</a></nav></header>
 <main>
 <section class="hero"><div class="wrap">
 <p class="label">Black Desert Online</p>
 <h1>Track your <em>grind.</em></h1>
-<p class="intro">See your loot, kills and silver per hour as you play. Compare runs to find out which grind spots pay off.</p>
+<p class="intro">Follow your silver per hour, review boss drops and compare what your fish could earn at different trade managers.</p>
 <div class="downloads">
 <a class="button" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M1 3 8.5 2v7H1zm9-1.2L19 .5V9h-9zM1 10.5h7.5V18L1 17zm9 0h9v9l-9-1.3z"/></svg>Download for Windows</a>
 <a class="button linux" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64"><svg aria-hidden="true" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Linux</a>
 </div>
-<small>64-bit desktop app <span>·</span> No tracker account required</small>
+<small>Windows x64 or Linux x86-64 <span>·</span> No tracker account required</small>
+<p class="setup-link"><a href="#setup">Check requirements and first-run permissions ↓</a></p>
 <p class="news"><a href="#fishing">New in 1.0.19 · Compare fish turn-in values ↓</a></p>
 </div></section>
 <section class="wrap preview" id="preview">
-<div class="caption"><h2>Live session</h2><a href="session.png">View full size ↗</a></div>
-<a href="session.png"><img class="screen" src="session.png" alt="Live Event Horizon session with hourly rates, XP gained, Agris usage, a pace chart, item values and zone events" width="1200" height="780"></a>
-<p class="sample">Sample session · Event Horizon</p>
+<div class="caption"><h2>Live session</h2><span class="sample">Sample session · Event Horizon</span></div>
+<a class="preview-shot" data-title="Live session" href="session.png" aria-label="Enlarge Live session screenshot"><img class="screen" src="session.png" alt="Live Event Horizon session with hourly rates, XP gained, Agris usage, a pace chart, item values and zone events" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
+
 <div class="features">
 <article><h3>Follow your pace</h3><p>Track kills, trash and silver per active hour alongside XP gained. Switch the chart between trash and silver, or set a 5, 15 or 30-minute silver window in Settings.</p></article>
 <article><h3>See what paid off</h3><p>Open the pickup timeline to see which monsters dropped your loot and how much Agris each kill cost, where known. Session insights shows the share of trash from random events.</p></article>
@@ -39,16 +50,16 @@
 <p>Open a <strong>Fishing</strong> session and choose <strong>Turn-in areas</strong> to compare distance bonuses. Select a destination to save it for that fishing area. Velia is recognized automatically. For other origins, you may need to choose the area yourself.</p>
 <p>Select your Trading level in <strong>Settings → Fishing bargain</strong> to include a successful bargain. Estimates assume 100% freshness and price. Your payout may differ.</p>
 <p><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.19">Read the release notes ↗</a></p></div>
-<div><a href="fishing.png"><img class="screen" src="fishing.png" alt="Six Velia fishing sessions sorted by estimated turn-in silver, with base values, kept fish, bonuses and XP" loading="lazy" width="1200" height="780"></a>
-<p class="sample">Sample fishing sessions · Velia to Bukpo · <a href="fishing.png">View full size ↗</a></p></div>
+<div><a class="preview-shot" data-title="Fishing" href="fishing.png" aria-label="Enlarge Fishing screenshot"><img class="screen" src="fishing.png" alt="Six Velia fishing sessions sorted by estimated turn-in silver, with base values, kept fish, bonuses and XP" loading="lazy" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
+<p class="sample">Sample fishing sessions · Velia to Bukpo</p></div>
 </section>
 <section class="wrap split" id="bosses">
 <div><p class="label">Boss history</p><h2>See what each boss dropped</h2>
 <p>Loot Tracker saves rewards from recognized bosses separately, even outside a grind. This update improves tracking when you share a kill or pick up several items at once.</p>
 <p>Filter encounters by Dark Rift, Land of the Morning Light, mainland world bosses, field bosses or guild raids. Open a row to see the items, quantities and estimated silver value.</p>
 <p>Vell, Garmoth and unrecognized bosses are excluded.</p></div>
-<div><a href="bosses.png"><img class="screen" src="bosses.png" alt="Bosses dashboard showing eight sample encounters, their categories, item counts and silver values" loading="lazy" width="1200" height="780"></a>
-<p class="sample">Sample encounters · <a href="bosses.png">View full size ↗</a></p></div>
+<div><a class="preview-shot" data-title="Bosses" href="bosses.png" aria-label="Enlarge Bosses screenshot"><img class="screen" src="bosses.png" alt="Bosses dashboard showing eight sample encounters, their categories, item counts and silver values" loading="lazy" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
+<p class="sample">Sample encounters</p></div>
 </section>
 <section id="setup"><div class="wrap split"><div><p class="label">Getting started</p><h2>Before your first run</h2>
 <p>Download one file for your platform and keep it in a folder where you can save changes. Use that file each time you open Loot Tracker.</p>
@@ -69,4 +80,24 @@
 <details><summary>Can I upload a session to Garmoth?</summary><p>Copy your API key from Garmoth Account Settings and save it under Settings → Garmoth uploads. In History, choose Upload beside a supported session. Review the items, class, specialization and drop rate before confirming.</p><p>Reupload is available in completed session details. It creates a new Garmoth entry, so remove the previous one on Garmoth if you want to avoid duplicates.</p></details>
 </div></section></main>
 <footer><div class="wrap"><span>Independent project. Unaffiliated with Pearl Abyss or Garmoth.</span><a href="https://github.com/cross-bdo/loot-tracker-releases/blob/main/THIRD-PARTY.md">Third-party licenses ↗</a></div></footer>
+<dialog id="gallery" aria-labelledby="gallery-title">
+  <div class="gallery-toolbar">
+    <h2 id="gallery-title" aria-live="polite"></h2>
+    <div class="zoom-controls">
+      <button type="button" id="smaller" aria-label="Zoom out" title="Zoom out (−)">−</button>
+      <button type="button" id="fit" aria-label="Fit screenshot to window" title="Fit to window (0)">Fit</button>
+      <button type="button" id="larger" aria-label="Zoom in" title="Zoom in (+)">+</button>
+    </div>
+    <button type="button" id="close" aria-label="Close gallery" title="Close (Esc)" autofocus>×</button>
+  </div>
+  <div class="photo-frame" tabindex="0" role="region" aria-label="Screenshot" aria-describedby="gallery-help">
+    <img alt="" draggable="false">
+  </div>
+  <div class="gallery-controls">
+    <button type="button" id="previous" aria-label="Previous screenshot" title="Previous (←)">←</button>
+    <div class="slides" role="group" aria-label="Choose a screenshot"></div>
+    <button type="button" id="next" aria-label="Next screenshot" title="Next (→)">→</button>
+  </div>
+  <p id="gallery-help"><span class="key-help">Use the arrows to browse. Select an image to zoom, then drag to explore. Esc closes the gallery.</span><span class="touch-help">Swipe to browse. Tap to zoom, then drag.</span></p>
+</dialog>
 </body></html>

@@ -10,7 +10,7 @@ header{border-bottom:1px solid #ffffff14}
 a{color:inherit;text-decoration:none}
 a:hover,summary:hover{color:var(--gold)}
 :focus-visible{outline:3px solid #70ebd5;outline-offset:4px}
-.hero{background:linear-gradient(0deg,#090a12,transparent 35%),linear-gradient(90deg,#090a12ea 0%,#090a12b8 30%,transparent 67%),url(horizon.png) 88% top/cover no-repeat}
+.hero{background:linear-gradient(0deg,#090a12,transparent 35%),linear-gradient(90deg,#090a12ea 0%,#090a12b8 30%,transparent 67%),url(horizon.jpg) 88% top/cover no-repeat}
 .hero .wrap{padding:clamp(72px,7vw,125px) 0 110px}
 p,h1,h2,h3{margin:0}
 .label{display:flex;align-items:center;gap:14px;color:var(--gold);font-size:12px;letter-spacing:2.5px;font-weight:700;text-transform:uppercase}
@@ -30,13 +30,15 @@ small span{margin:0 7px}
 .caption{margin-bottom:20px}
 h2{font-size:clamp(28px,3vw,40px);line-height:1.18;letter-spacing:-.04em;font-weight:600}
 .caption h2{font-size:26px}
-.caption a,footer a{color:var(--gold);font-size:14px}
+footer a{color:var(--gold);font-size:14px}
 .screen{display:block;width:100%;height:auto;border-radius:15px;border:1px solid #393d56;box-shadow:0 18px 65px #0005}
 .sample{margin-top:11px;text-align:center}
+.setup-link{font-size:14px;margin-top:6px;color:#e3e1f1}
+.setup-link a{text-decoration:underline;text-underline-offset:3px}
 .news{margin-top:18px;font-size:15px;font-weight:600}
-.news a,#bosses p a{color:var(--gold)}
-.news a:hover,#bosses p a:hover{text-decoration:underline}
-#bosses{align-items:center;border-top:1px solid var(--line)}
+.news a,.split p a{color:var(--gold)}
+.news a:hover,.split p a:hover{text-decoration:underline}
+
 .features,.split{display:grid;gap:5%;padding:72px 0 90px}
 .features{grid-template-columns:repeat(3,1fr)}
 h3{font-size:21px;font-weight:600;letter-spacing:-.5px}
@@ -58,12 +60,12 @@ details[open] summary:after{content:"−"}
 footer{border-top:1px solid var(--line);padding:28px 0}
 @media(min-width:851px) and (max-width:980px){nav{gap:16px}}
 @media(max-width:850px){
-.wide{display:none}
+.sections{order:3;flex:0 0 100%;justify-content:space-between}
 .features,.split{grid-template-columns:1fr;gap:32px;padding:50px 0}
-.hero{background-image:linear-gradient(0deg,#090a12 2%,#090a12ee 46%,transparent 90%),url(horizon.png);background-size:cover,auto 65%;background-position:center,100% top;background-repeat:no-repeat}
+.hero{background-image:linear-gradient(0deg,#090a12 2%,#090a12ee 46%,transparent 90%),url(horizon.jpg);background-size:cover,auto 65%;background-position:center,100% top;background-repeat:no-repeat}
 .hero .wrap{padding:190px 0 65px}
 footer div{align-items:flex-start;flex-direction:column;gap:10px}
-nav{height:66px;gap:18px;font-size:14px}
+nav{flex-wrap:wrap;height:auto;padding:12px 0;gap:10px;font-size:14px}
 .brand{font-size:17px;gap:7px}
 .brand img{width:30px;height:30px}
 }
@@ -77,5 +79,63 @@ small{font-size:13px}
 .caption h2{font-size:22px}
 .screen{border-radius:7px}
 }
-@media(max-width:365px){nav a[href="#setup"]{display:none}.downloads{flex-direction:column}}
+@media(max-width:365px){.sections{font-size:12px}.downloads{flex-direction:column}}
 
+
+/* Section links and screenshot previews */
+.skip{position:absolute;z-index:1;left:1rem;top:-8rem;padding:.65rem 1rem;background:#111827}
+.skip:focus{top:1rem}
+.sections{display:flex;align-items:center;gap:inherit}
+.sections a{padding:6px 0}
+#fishing,#bosses{align-items:center;border-top:1px solid var(--line)}
+.caption .sample{margin:0;text-align:right}
+.preview-shot{position:relative;display:block;border-radius:15px;cursor:zoom-in}
+.expand{position:absolute;bottom:14px;right:14px;display:flex;align-items:center;gap:8px;
+  padding:7px 13px;border:1px solid #57617a;border-radius:8px;background:#111827ee;color:white;font-size:14px}
+.expand svg{fill:none;stroke:currentColor;stroke-width:2;width:16px;height:16px}
+.preview-shot:is(:hover,:focus-visible) .screen{border-color:var(--gold)}
+.preview-shot:is(:hover,:focus-visible) .expand{background:var(--gold);color:#211708;border-color:transparent}
+
+/* The dialog keeps the controls visible while a magnified image scrolls. */
+html:has(#gallery[open]){overflow:hidden}
+#gallery{padding:0;border:1px solid #39425a;border-radius:16px;background:#101421;color:white;
+  width:min(96vw,1600px);max-width:100%;height:94vh;height:94dvh;max-height:100%;overflow:hidden}
+#gallery[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto}
+#gallery::backdrop{background:#030510ec}
+.gallery-toolbar,.zoom-controls,.gallery-controls,.slides{display:flex;gap:8px;align-items:center}
+.gallery-toolbar,.gallery-controls{padding:10px 16px}
+#gallery-title{margin-right:auto;letter-spacing:-.03em;font:600 20px/1.2 "Segoe UI",system-ui,sans-serif}
+#gallery button{cursor:pointer;min-height:44px;min-width:44px;display:grid;place-items:center;
+  padding:0 10px;font:inherit;color:#f8f6ff;background:#1a2134;border:1px solid #424e66;border-radius:9px}
+#gallery button:is(:hover,:focus-visible,[aria-current=true]){color:var(--gold);border-color:var(--gold);background:#292638}
+#gallery button:disabled{opacity:.42;cursor:default}
+#gallery :is(#close,#smaller,#larger,#next,#previous){font-size:24px;line-height:1}
+#gallery #close{margin-left:14px}
+#gallery #fit{width:72px;font-size:14px;font-variant-numeric:tabular-nums}
+.photo-frame{display:grid;grid-template-columns:100%;grid-template-rows:100%;overflow:auto;overscroll-behavior:contain;
+  background:#060913;outline-offset:-3px;scrollbar-color:#586784 #101421;touch-action:pan-y pinch-zoom}
+.photo-frame img{display:block;margin:auto;cursor:zoom-in;user-select:none;-webkit-user-drag:none}
+.photo-frame.zoomed{touch-action:pan-x pan-y pinch-zoom}
+.zoomed img{cursor:grab}
+.dragging img{cursor:grabbing}
+.gallery-controls{justify-content:center;gap:20px}
+#gallery .slides button{font-size:14px;padding:0 16px}
+#gallery-help{margin:0 12px 12px;color:var(--muted);font-size:13px;text-align:center}
+#gallery-help .touch-help{display:none}
+@media(max-width:620px),(max-height:500px){
+  #gallery{width:100%;height:100vh;height:100dvh;border:0;border-radius:0}
+  .gallery-toolbar,.gallery-controls{padding:8px;gap:6px}
+  .zoom-controls,.slides{gap:4px}
+  #gallery #close{margin-left:0}
+  #gallery #fit{width:56px;padding:0}
+  #gallery-title{font-size:16px}
+  #gallery .slides button{font-size:13px;padding:0 8px}
+  #gallery-help .key-help{display:none}
+  #gallery-help .touch-help{display:inline}
+  .caption .sample{font-size:12px;max-width:48%}
+  .expand{bottom:8px;right:8px;font-size:12px;padding:5px 8px}
+}
+@media(max-width:375px){
+  #gallery .slides button{font-size:12px;padding:0 5px}
+  #gallery-title{font-size:14px}
+}
