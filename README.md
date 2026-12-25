@@ -2,34 +2,39 @@
 
 Follow your Black Desert grind, compare silver per hour, review fishing sessions and see which bosses dropped your loot. No tracker account is required.
 
-[See the dashboard and setup guide](https://cross-bdo.github.io/loot-tracker-releases/) · [All releases](https://github.com/cross-bdo/loot-tracker-releases/releases)
+[See the dashboard and setup guide](https://cross-bdo.github.io/loot-tracker-releases/) Â· [All releases](https://github.com/cross-bdo/loot-tracker-releases/releases)
 
-## New in [1.0.19](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.19)
+## New in [1.0.20](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.20)
 
-[Compare fishing sessions](https://cross-bdo.github.io/loot-tracker-releases/#fishing) by estimated turn-in silver. Open a session to see the value of each catch alongside your bonus rewards and XP.
+- **[Overview](https://cross-bdo.github.io/loot-tracker-releases/#preview)** combines grinding, fishing and boss loot. Compare daily values, set a silver goal and see your top zones.
+- **[History](https://cross-bdo.github.io/loot-tracker-releases/#history)** remembers your sort order and columns. Open a completed run and choose **Edit** to correct an item total, split the run or merge it with the next eligible run in that zone. A split estimates XP and unmatched Agris by active time. Edits leave Garmoth uploads unchanged.
+- **Insights** compares two runs side by side, separates rare drops from regular earnings and explains which sessions qualify for efficiency progress.
+- **Settings → Backups** lets you create and restore local backups. Loot Tracker keeps the last seven daily backups and saves a copy before edits. Wait until grinding and fishing have ended to restore all grind, boss and fishing history together. Your settings stay unchanged.
 
-1. Choose **Turn-in areas**. Velia is recognized automatically. For other origins, you may need to select the area yourself.
+## Fishing
+
+[Compare fishing sessions](https://cross-bdo.github.io/loot-tracker-releases/#fishing) by turn-in silver. Use **Fishing → Insights** to compare origins and species.
+
+1. Open a session and choose **Turn-in areas**. Velia is recognized automatically. For other origins, you may need to select the area yourself.
 2. Compare distance bonuses and select **Set default** beside a destination. Each fishing area can have its own default.
-3. Set your Trading level in **Settings → Fishing bargain** to include a successful bargain. Estimates assume 100% freshness and price. Actual payouts may vary.
+3. Set your Trading level in **Settings → Fishing bargain** to include a successful bargain. Open **Sale details** in a session to adjust the average freshness or replace the estimate with your actual payout.
 
-Fishing sessions now end after 30 minutes without a catch by default. Change the timer under **Settings → Automatic sessions**. Automatically discarded fish keep the session active without increasing the kept count.
-
-This release also improves tracking for shared kills and pickups containing several items, including boss rewards.
+Fishing sessions end after 30 minutes without a catch by default. Change the timer under **Settings → Automatic sessions**. Automatically discarded fish keep the session active without increasing the kept count. Bonus items are listed separately from trade fish.
 
 ## Download
 
 Keep the downloaded file in a folder where you can save changes and open it each time you play.
 
-- **[Windows x64 · 81 MB](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** — Double-click `LootTracker.exe`. Windows may show an unknown publisher warning because the app is unsigned. Approve the one-time administrator prompt to install the recorder. The dashboard opens while the recorder connects.
-- **[Linux x86-64 · 113 MB](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** — Allow execution in file properties or run `chmod +x LootTracker-linux-x86_64`. Open the file and approve the recorder permission. Linux may ask again after a recorder update. Use Proton or Wine for Black Desert. You’ll need X11 or XWayland, standard graphics libraries, `pkexec` and `setcap`. Only the overlay requires the separate Omarchy plugin.
+- **[Windows x64 Â· 81 MB](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** â€” Double-click `LootTracker.exe`. Windows may show an unknown publisher warning because the app is unsigned. Approve the one-time administrator prompt to install the recorder. The dashboard opens while the recorder connects.
+- **[Linux x86-64 Â· 113 MB](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** â€” Allow execution in file properties or run `chmod +x LootTracker-linux-x86_64`. Open the file and approve the recorder permission. Linux may ask again after a recorder update. Use Proton or Wine for Black Desert. Youâ€™ll need X11 or XWayland, standard graphics libraries, `pkexec` and `setcap`. Only the overlay requires the separate Omarchy plugin.
 
 ## Start tracking
 
 You can open Loot Tracker before starting the game. Your first recognized trash pickup starts a grind session. In **Live session**, follow your pace, XP and Agris or resume the latest stopped run. **Bosses** saves recognized boss rewards separately, even outside a grind session. Vell, Garmoth and unrecognized bosses are excluded.
 
-## Update without interrupting a grind
+## Update Loot Tracker
 
-Loot Tracker checks on startup. You can also use **Settings → Software updates**. From 1.0.16 onward, tracking continues while the next update gets ready. A brief restart is still required. Your history and settings carry over.
+Loot Tracker checks on startup. You can also use **Settings â†’ Software updates**. From 1.0.16 onward, tracking continues while the next update gets ready. A brief restart is still required. Your history and settings carry over.
 
 Choose **Update after session** and leave the tracker open until the session ends. Pausing keeps the update on hold. **Update and restart now** saves your session, but you could miss pickups during reconnection.
 
@@ -41,6 +46,6 @@ History and settings stay on your computer under `%LOCALAPPDATA%\LootTracker` on
 
 ## Optional Garmoth uploads
 
-Save your Garmoth API key in **Settings → Garmoth uploads**. In **History**, choose **Upload** beside a supported session and review the items, silver, class, specialization and drop rate. **Upload session** sends the displayed session data and your API key to Garmoth. **Reupload** in completed session details creates a separate entry. Remove the old entry on Garmoth first to avoid duplicates.
+Save your Garmoth API key in **Settings â†’ Garmoth uploads**. In **History**, choose **Upload** beside a supported session and review the items, silver, class, specialization and drop rate. **Upload session** sends the displayed session data and your API key to Garmoth. **Reupload** in completed session details creates a separate entry. Remove the old entry on Garmoth first to avoid duplicates.
 
 Independent project. Unaffiliated with Pearl Abyss or Garmoth. [Third-party licenses](THIRD-PARTY.md)
