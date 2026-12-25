@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Loot Tracker — Black Desert Online grind tracker for Windows and Linux</title>
-<meta name="description" content="Compare fish turn-in values and track boss drops, grind sessions, silver per hour and Agris in Black Desert Online. Download Loot Tracker for Windows or Linux.">
+<title>Loot Tracker — Black Desert Online activity tracker for Windows and Linux</title>
+<meta name="description" content="Track grinding, gathering routes, fish turn-ins, boss drops and silver per hour in Black Desert Online. Download Loot Tracker for Windows or Linux.">
 <meta name="theme-color" content="#090a12">
 <link rel="canonical" href="https://cross-bdo.github.io/loot-tracker-releases/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cross-bdo.github.io/loot-tracker-releases/">
 <meta property="og:title" content="Loot Tracker for Black Desert Online">
-<meta property="og:description" content="Review grind sessions, compare fish prices and see what each boss dropped. Available on Windows and Linux.">
+<meta property="og:description" content="Review grind sessions and gathering routes, compare fish prices and see what each boss dropped. Available on Windows and Linux.">
 <meta property="og:image" content="https://cross-bdo.github.io/loot-tracker-releases/overview.png">
-<meta property="og:image:alt" content="Grinding, fishing and boss loot on the Loot Tracker Overview">
+<meta property="og:image:alt" content="Grinding, gathering, fishing and boss loot on the Loot Tracker Overview">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="app-icon.png">
 <link rel="stylesheet" href="site.css">
@@ -21,26 +21,26 @@
 <body>
 <a class="skip" href="#preview">Skip to screenshots</a>
 <header><nav aria-label="Main"><a class="brand" href="./"><img src="app-icon.png" width="38" height="38" alt="">Loot Tracker</a>
-<div class="sections"><a href="#preview">Dashboard</a><a href="#fishing">Fishing</a><a href="#bosses">Bosses</a><a href="#setup">Setup</a><a href="#faq">FAQ</a></div>
+<div class="sections"><a href="#preview">Dashboard</a><a href="#gathering">Gathering</a><a href="#fishing">Fishing</a><a href="#bosses">Bosses</a><a href="#setup">Setup</a><a href="#faq">FAQ</a></div>
 <a href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest">Releases ↗</a></nav></header>
 <main>
 <section class="hero"><div class="wrap">
 <p class="label">Black Desert Online</p>
-<h1>Track your <em>grind.</em></h1>
-<p class="intro">Follow your silver per hour, review boss drops and compare what your fish could earn at different trade managers.</p>
+<h1>Track your <em>loot.</em></h1>
+<p class="intro">Compare grinding and gathering income, review boss drops and see what your fish could earn at different trade managers.</p>
 <div class="downloads">
 <a class="button" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M1 3 8.5 2v7H1zm9-1.2L19 .5V9h-9zM1 10.5h7.5V18L1 17zm9 0h9v9l-9-1.3z"/></svg>Download for Windows</a>
 <a class="button linux" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64"><svg aria-hidden="true" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Linux</a>
 </div>
 <small>Windows x64 or Linux x86-64 <span>·</span> No tracker account required</small>
 <p class="setup-link"><a href="#setup">Check requirements and first-run permissions ↓</a></p>
-<p class="news"><a href="#fishing">New in 1.0.21 · Track fish sales automatically ↓</a></p>
+<p class="news"><a href="#gathering">New in 1.0.22 · Track your gathering routes and earnings ↓</a></p>
 </div></section>
 <section class="wrap preview" id="preview">
 <div class="caption"><h2>Overview</h2><span class="sample">Sample data · Last 7 days</span></div>
-<a class="preview-shot" data-title="Overview" href="overview.png" aria-label="Enlarge Overview screenshot"><img class="screen" src="overview.png" alt="Overview with estimated silver from grinding, fishing and bosses, a daily chart, silver goal and top grind zones" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
+<a class="preview-shot" data-title="Overview" href="overview.png" aria-label="Enlarge Overview screenshot"><img class="screen" src="overview.png" alt="Overview with estimated silver from grinding, gathering, fishing and bosses, a daily chart, silver goal and top grind zones" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
 <div class="features">
-<article><h3>See the whole week</h3><p>Compare the value of your grind sessions, fishing trips and boss loot. Select a chart label to show or hide that activity.</p></article>
+<article><h3>See the whole week</h3><p>Compare earnings from grinding, gathering, fishing and bosses. Select a chart label to show or hide that activity.</p></article>
 <article><h3>Set a silver goal</h3><p>Select the amount beneath the ring to change your target. The ring shows how close you are for the period you choose.</p></article>
 <article><h3>Compare runs fairly</h3><p>Grinding efficiency compares complete runs of at least 30 active minutes at Agris off and level-two loot scroll. Open Zone insights to see why a run was excluded.</p></article>
 </div></section>
@@ -52,12 +52,20 @@
 <p class="sample">Sample session · Event Horizon</p></div>
 </section>
 <section class="wrap split" id="history">
-<div><p class="label">History</p><h2>Keep your runs in order</h2>
-<p>Choose which columns to show, find a run by zone or date, and compare two sessions side by side in Insights.</p>
-<p>Open a finished run and select <strong>Edit</strong> to correct an item total, split the session or merge it with the next eligible run. Edits stay on your computer. Existing Garmoth uploads stay unchanged.</p>
+<div><p class="label">Grinding and Gathering</p><h2>Compare runs by day</h2>
+<p>Each activity has its own timeline and column settings. Select a date with several sessions to see total silver, combined duration and hourly rates based on active time. Select the date again to see individual sessions.</p>
+<p>In Grinding, open a finished run and select <strong>Edit</strong> to correct an item total, split the session or merge it with the next eligible run. Edits stay on your computer. Existing Garmoth uploads stay unchanged.</p>
 <p>Loot Tracker saves a backup before each edit. Find it under <strong>Settings → Backups</strong>.</p></div>
-<div><a class="preview-shot" data-title="History" href="history.png" aria-label="Enlarge History screenshot"><img class="screen" src="history.png" loading="lazy" alt="Eight sample grind sessions grouped by date, showing time, trash, Agris, silver and upload status" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
+<div><a class="preview-shot" data-title="Grinding" href="history.png" aria-label="Enlarge Grinding screenshot"><img class="screen" src="history.png" loading="lazy" alt="Eight sample grind sessions grouped by date, showing duration, trash per hour, silver per hour and total silver" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
 <p class="sample">Sample grind history</p></div>
+</section>
+<section class="wrap split" id="gathering">
+<div><p class="label">Gathering</p><h2>Review your route</h2>
+<p>See how much sap, ore or other material you collected per hour alongside energy used, Gathering XP and total silver. The overlay follows your pace while you play.</p>
+<p>Open a session to see your route from the first gather to the last. You can switch tools without splitting the session. The method you used most determines the icon in your history.</p>
+<p>Detected events appear beside the route. Minigame outcomes are estimates. Afuaru counts as looted when you defeat him and collect his rewards.</p></div>
+<div><a class="preview-shot" data-title="Gathering" href="gathering.png" aria-label="Enlarge Gathering screenshot"><img class="screen" src="gathering.png" loading="lazy" alt="Gathering route with 185 marked gathers, minigames, an Afuaru encounter and an Ash Sap loot breakdown" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
+<p class="sample">Sample session · Biraghi’s Den</p></div>
 </section>
 <section class="wrap split" id="fishing">
 <div><p class="label">Fishing</p><h2>See what your catch earned</h2>
@@ -83,17 +91,18 @@
 <h3>Linux x86-64 · 113 MB</h3><p>Allow execution in file properties or run the command below in your download folder. Open the file and approve the recorder permission.</p>
 <pre>chmod +x LootTracker-linux-x86_64</pre>
 <p>Run Black Desert under Proton or Wine. You’ll need X11 or XWayland, standard graphics libraries, <code>pkexec</code> and <code>setcap</code>. Linux may ask for permission again after a recorder update.</p>
-<h3>In Black Desert</h3><p>Your first recognized trash pickup starts a grind session automatically. Open Live session to follow it, or Bosses to review recognized boss drops. After stopping, choose Resume to continue your last run or New session to start fresh.</p>
+<h3>In Black Desert</h3><p>Your first recognized trash pickup or gather starts a session automatically. <strong>Live session</strong> shows your current activity. When you stop, choose <strong>Resume</strong> to continue the last Grinding or Gathering session.</p>
 <h3>On-screen panels</h3><p>Windows includes the overlay. On Linux the overlay needs the separate Omarchy plugin. The dashboard and tracking work without it.</p><p>In Settings → Game overlay, choose which panels to show. Turn on <strong>Unlock to move</strong> to position loot and XP independently, even between sessions. Lock them again when done. Hidden panels still track data.</p></div></div></section>
 <section class="wrap split" id="faq"><h2>Common questions</h2><div>
+<details><summary>How do I pause or end a session?</summary><p>Use the controls in <strong>Live session</strong>. On Windows, open <strong>Settings → Global shortcuts</strong>, select a shortcut and press your preferred combination. One shortcut toggles pause and resume. The other ends the session. Both work during Grinding and Gathering while the game has focus.</p><p>Adjust idle timers under <strong>Settings → Automatic sessions</strong>. Gathering pauses after five idle minutes and ends ten minutes later by default. Previous Grinding timers round up to whole minutes.</p></details>
 <details><summary>When does a fishing session end?</summary><p>By default, a session ends after 30 minutes without a catch. Adjust this under <strong>Settings → Automatic sessions</strong>. Automatically discarded fish keep the session active. Only kept fish count toward the estimated value. Bonus rewards and XP appear separately.</p></details>
 <details><summary>How are fish sales estimated?</summary><p>For unsold fish, choose a destination and set your Trading rank under <strong>Settings → Fishing bargain</strong> to include a successful bargain. Velia is recognized automatically. You may need to choose another origin manually. Use <strong>Sale details</strong> to adjust freshness or enter a payout if the tracker missed the sale.</p></details>
-<details><summary>Why does the recorder need permission?</summary><p>Loot Tracker reads Black Desert network traffic on your computer to detect pickups, catches, fish sales, Trading progress, kills, combat XP and loot conditions. On Windows, it may briefly read the game screen at startup to check the loot-scroll timer.</p></details>
+<details><summary>Why does the recorder need permission?</summary><p>Loot Tracker reads Black Desert network traffic on your computer to detect pickups, gather locations, energy use, catches, fish sales, kills, XP and loot conditions. On Windows, it may briefly read the game screen at startup to check the loot-scroll timer.</p></details>
 <details><summary>Why is my loot scroll level blank?</summary><p>If your scroll was already running, the tracker may need two timer readings to identify the level. Once it does, it can also fill in earlier drops from the same connection.</p></details>
 <details><summary>Where does my data go?</summary><p>History and settings stay on your computer. The app contacts external services for updates, prices and item information. Garmoth uploads are optional and require your confirmation.</p><p>Windows uses <code>%LOCALAPPDATA%\LootTracker</code>. Linux uses <code>$XDG_DATA_HOME/loot-tracker</code>, usually <code>~/.local/share/loot-tracker</code>.</p></details>
-<details><summary>How do I restore a backup?</summary><p>Open <strong>Settings → Backups</strong> to create a backup or choose one of the last seven daily backups. Wait until grinding and fishing have ended before restoring. Restore replaces grind, boss and fishing history together. Your settings stay unchanged.</p></details>
-<details><summary>How do I update?</summary><p><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.21">Read the 1.0.21 release notes ↗</a></p><p>Loot Tracker checks on startup. You can also open Settings → Software updates → Check for updates. From 1.0.16 onward, you can keep tracking while the next update gets ready. A brief restart is still required. Your history and settings carry over.</p><p>To avoid missing drops, choose <strong>Update after session</strong> and leave the tracker open until the session ends. Pausing keeps the update on hold. <strong>Update and restart now</strong> saves your run, but you may miss drops while the recorder reconnects.</p></details>
-<details><summary>Can I upload a session to Garmoth?</summary><p>Copy your API key from Garmoth Account Settings and save it under Settings → Garmoth uploads. In History, choose Upload beside a supported session. Review the items, class, specialization and drop rate before confirming.</p><p>Reupload is available in completed session details. It creates a new Garmoth entry, so remove the previous one on Garmoth if you want to avoid duplicates.</p></details>
+<details><summary>How do I restore a backup?</summary><p>Open <strong>Settings → Backups</strong> to create a backup or choose one of the last seven daily backups. End all active sessions before restoring. A restore replaces your Grinding, Gathering, Fishing and Bosses history together. Your settings stay unchanged.</p></details>
+<details><summary>How do I update?</summary><p><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.22">Read the 1.0.22 release notes ↗</a></p><p>Loot Tracker checks on startup. You can also open Settings → Software updates → Check for updates. From 1.0.16 onward, you can keep tracking while the next update gets ready. A brief restart is still required. Your history and settings carry over.</p><p>To avoid missing drops, choose <strong>Update after session</strong> and leave the tracker open until the session ends. Pausing keeps the update on hold. <strong>Update and restart now</strong> saves your run, but you may miss drops while the recorder reconnects.</p></details>
+<details><summary>Can I upload a session to Garmoth?</summary><p>Copy your API key from Garmoth Account Settings and save it under Settings → Garmoth uploads. In Grinding, choose Upload beside a supported session. Review the items, class, specialization and drop rate before confirming.</p><p>Reupload is available in completed session details. It creates a new Garmoth entry, so remove the previous one on Garmoth if you want to avoid duplicates.</p></details>
 </div></section></main>
 <footer><div class="wrap"><span>Independent project. Unaffiliated with Pearl Abyss or Garmoth.</span><a href="https://github.com/cross-bdo/loot-tracker-releases/blob/main/THIRD-PARTY.md">Third-party licenses ↗</a></div></footer>
 <dialog id="gallery" aria-labelledby="gallery-title">
