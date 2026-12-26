@@ -1,22 +1,22 @@
 # Loot Tracker
 
-Compare silver per hour from grinding and gathering in Black Desert, review fish sales and see which bosses dropped your loot. No tracker account is required.
+Compare silver per hour from grinding, gathering and farming in Black Desert, review fish sales and see which bosses dropped your loot. No tracker account is required.
 
 [See the dashboard and setup guide](https://cross-bdo.github.io/loot-tracker-releases/) · [All releases](https://github.com/cross-bdo/loot-tracker-releases/releases)
 
-## New in [1.0.22](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.22)
+## New in [1.0.27](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.27)
 
-- **[Gathering](https://cross-bdo.github.io/loot-tracker-releases/#gathering)** starts automatically. Follow gathers per hour, energy used, Gathering XP and loot value. Open a session to see your route and any detected minigames or Afuaru encounters. Minigame outcomes are estimates.
-- **Grinding** and **Gathering** have separate timelines. Select a date with multiple sessions to see combined active time, hourly rates and total silver.
-- In **Settings → Automatic sessions**, adjust each activity separately. Gathering pauses after five idle minutes and ends ten minutes later by default. Previous Grinding timers round up to whole minutes.
-- On Windows, open **Settings → Global shortcuts** and press your preferred key combinations to pause or resume and end Grinding or Gathering sessions while playing.
+- **[Farming](https://cross-bdo.github.io/loot-tracker-releases/#farming)** has its own history. Review crops bred and harvested, Farming XP, mole encounters and their rewards.
+- **[Fishing](https://cross-bdo.github.io/loot-tracker-releases/#fishing)** stays open across breaks. Sell fish or choose **Finish session** to close it. Tracking also covers fish caught by hand and sales from both inventory and the fish tank.
+- **[Live session](https://cross-bdo.github.io/loot-tracker-releases/#live)** shows totals with hourly rates underneath. If you used Agris, compare your trash per hour with an estimate without Agris. See your Agris usage under **Loot conditions**.
 
 ## Explore the dashboard
 
-- **[Overview](https://cross-bdo.github.io/loot-tracker-releases/#preview)** combines grinding, gathering, fishing and boss loot. Compare daily values, set a silver goal and see your top zones.
+- **[Overview](https://cross-bdo.github.io/loot-tracker-releases/#preview)** combines grinding, gathering, farming, fishing and boss loot. Compare daily values, set a silver goal and see your top zones.
 - **[Grinding](https://cross-bdo.github.io/loot-tracker-releases/#history)** remembers your sort order and columns. Open a completed run and choose **Edit** to correct an item total, split the run or merge it with the next eligible run in that zone. A split estimates XP and unmatched Agris by active time. Edits leave Garmoth uploads unchanged.
+- **[Gathering](https://cross-bdo.github.io/loot-tracker-releases/#gathering)** shows your route, gathers per hour, energy used, Gathering XP and loot value. See estimated minigame outcomes and Afuaru encounters beside the route.
 - **Insights** compares two runs side by side, separates rare drops from regular earnings and explains which sessions qualify for efficiency progress.
-- **Settings → Backups** lets you create and restore local backups. Loot Tracker keeps the last seven daily backups and saves a copy before edits. End all active sessions before restoring. A restore replaces history for all four activities together and leaves your settings unchanged.
+- **Settings → Backups** lets you create and restore local backups. Loot Tracker keeps the last seven daily backups and saves a copy before edits. End all active sessions before restoring. A restore replaces history for all five activities together and leaves your settings unchanged.
 
 ## Fishing
 
@@ -26,18 +26,20 @@ Compare silver per hour from grinding and gathering in Black Desert, review fish
 2. Compare distance bonuses and select **Set default** beside a destination. Each fishing area can have its own default.
 3. Set your Trading level in **Settings → Fishing bargain** to include a successful bargain. Open **Sale details** in a session to adjust the average freshness or enter your payout if the tracker missed the sale.
 
-Fishing sessions end after 30 minutes without a catch by default. Change the timer under **Settings → Automatic sessions**. Automatically discarded fish keep the session active without increasing the kept count. Bonus items are listed separately from trade fish.
+Duration counts recorded fishing time. Sessions without timing data show a dash and stay out of hourly rates. Automatically discarded fish do not increase the kept count. Bonus items are listed separately from trade fish.
 
 ## Download
 
 Keep the downloaded file in a folder where you can save changes and open it each time you play.
 
-- **[Windows x64 · 81 MB](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** — Double-click `LootTracker.exe`. Windows may show an unknown publisher warning because the app is unsigned. Approve the one-time administrator prompt to install the recorder. The dashboard opens while the recorder connects.
+- **[Windows x64 · 81.5 MB](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** — Double-click `LootTracker.exe`. Windows may show an unknown publisher warning because the app is unsigned. Approve the one-time administrator prompt to install the recorder. The dashboard opens while the recorder connects.
 - **[Linux x86-64 · 113 MB](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** — Allow execution in file properties or run `chmod +x LootTracker-linux-x86_64`. Open the file and approve the recorder permission. Linux may ask again after a recorder update. Use Proton or Wine for Black Desert. You’ll need X11 or XWayland, standard graphics libraries, `pkexec` and `setcap`. Only the overlay requires the separate Omarchy plugin.
 
 ## Start tracking
 
-You can open Loot Tracker before starting the game. Your first recognized trash pickup starts Grinding. Your first recognized gather starts Gathering. **Live session** shows the current activity or lets you resume your last stopped Grinding or Gathering session. **Bosses** saves recognized boss rewards separately, even outside a grind session. Vell, Garmoth and unrecognized bosses are excluded.
+You can open Loot Tracker before starting the game. Your first recognized trash pickup starts Grinding. Your first recognized gather starts Gathering. Breeding or harvesting a crop starts Farming. **Live session** shows the current activity or lets you resume your last stopped Grinding, Gathering or Farming session. **Bosses** saves recognized boss rewards separately, even outside a grind session. Vell, Garmoth and unrecognized bosses are excluded.
+
+Under **Settings → Automatic sessions**, adjust the Grinding timers separately from the shared Gathering and Farming timers. Gathering and Farming pause after five idle minutes and end ten minutes later by default. On Windows, use **Settings → Global shortcuts** to assign keys for pausing, resuming and ending these sessions during play.
 
 ## Update Loot Tracker
 
