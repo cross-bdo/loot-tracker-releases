@@ -4,10 +4,11 @@ Compare silver per hour from grinding, gathering and farming in Black Desert, re
 
 [See the dashboard and setup guide](https://cross-bdo.github.io/loot-tracker-releases/) · [All releases](https://github.com/cross-bdo/loot-tracker-releases/releases)
 
-## New in [1.0.30](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.30)
+## New in [1.0.31](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.31)
 
-- Already playing? Open Loot Tracker without switching characters or signing in again. It can recognize your active character from a personal inventory change, such as a loot pickup, or from matching character updates before your next XP gain.
-- Recognition can take longer while you’re idle. Changes to a mount’s inventory or town storage alone won’t replace a character the tracker has already recognized.
+Loot Tracker now accepts plugins signed by more trusted publishers. Update Loot Tracker before installing a plugin from a newly approved publisher. Your existing signed plugins keep working.
+
+Open **Settings → Plugins → Install plugin**, select the file for your platform and choose **Restart now** when you’re ready. Review [plugin access](#permissions-and-privacy) before installing.
 
 ## Explore the dashboard
 
@@ -45,6 +46,8 @@ Keep the downloaded file in a folder where you can save changes and open it each
 - **[Linux x86-64 · 113 MB](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** — Allow execution in file properties or run `chmod +x LootTracker-linux-x86_64`. Open the file and approve the recorder permission. Linux may ask again after a recorder update. Use Proton or Wine for Black Desert. You’ll need X11 or XWayland, standard graphics libraries, `pkexec` and `setcap`. Only the overlay requires the separate Omarchy plugin.
 
 ## Start tracking
+
+Already playing? You can start tracking without switching characters or signing in again. A personal inventory change, such as a loot pickup, or matching character updates can identify your active character before your next XP gain. Recognition may take longer while you’re idle.
 
 Open Loot Tracker before starting the game or while you’re playing. It records new activity from the time it connects. Your first recognized trash pickup starts Grinding. Your first recognized gather starts Gathering. Breeding or harvesting a crop starts Farming. **Live session** shows the current activity or lets you resume your last stopped Grinding, Gathering, Farming or crafting session. **Bosses** saves recognized boss rewards separately, even outside a grind session. Vell, Garmoth and unrecognized bosses are excluded.
 
