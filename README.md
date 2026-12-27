@@ -4,11 +4,9 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.32](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.32)
+## New in [1.0.33](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.33)
 
-- **Game clock** shows the in-game time and a countdown to day or night, even between sessions. Find it in **Settings → Game overlay**.
-- **Bosses** now includes more late pickups and chest rewards, including Khan loot and Morning Light tokens.
-- **Crafting** shows profit once prices are available.
+Fixed an issue that could inflate kill counts and add extra waves to zone events.
 
 ## Get started
 
