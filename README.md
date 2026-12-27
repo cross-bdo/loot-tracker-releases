@@ -4,11 +4,10 @@ Compare silver per hour from grinding, gathering and farming in Black Desert, re
 
 [See the dashboard and setup guide](https://cross-bdo.github.io/loot-tracker-releases/) · [All releases](https://github.com/cross-bdo/loot-tracker-releases/releases)
 
-## New in [1.0.29](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.29)
+## New in [1.0.30](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.30)
 
-- Loot Tracker can recognize your character as you enter the world, before your first XP gain. This helps keep nearby players’ activity out of your session.
-- **Settings → Plugins** shows which recorder data each plugin requests. Hover over **Event access** to see the categories. Automatic plugin updates cannot change these permissions.
-- Town storage balances are tracked only while an enabled plugin requests them. To clear those balances, disable every plugin with **Storage access** and restart Loot Tracker. Your crafting and session history stay intact.
+- Already playing? Open Loot Tracker without switching characters or signing in again. It can recognize your active character from a personal inventory change, such as a loot pickup, or from matching character updates before your next XP gain.
+- Recognition can take longer while you’re idle. Changes to a mount’s inventory or town storage alone won’t replace a character the tracker has already recognized.
 
 ## Explore the dashboard
 
@@ -47,7 +46,7 @@ Keep the downloaded file in a folder where you can save changes and open it each
 
 ## Start tracking
 
-You can open Loot Tracker before starting the game. Your first recognized trash pickup starts Grinding. Your first recognized gather starts Gathering. Breeding or harvesting a crop starts Farming. **Live session** shows the current activity or lets you resume your last stopped Grinding, Gathering, Farming or crafting session. **Bosses** saves recognized boss rewards separately, even outside a grind session. Vell, Garmoth and unrecognized bosses are excluded.
+Open Loot Tracker before starting the game or while you’re playing. It records new activity from the time it connects. Your first recognized trash pickup starts Grinding. Your first recognized gather starts Gathering. Breeding or harvesting a crop starts Farming. **Live session** shows the current activity or lets you resume your last stopped Grinding, Gathering, Farming or crafting session. **Bosses** saves recognized boss rewards separately, even outside a grind session. Vell, Garmoth and unrecognized bosses are excluded.
 
 Under **Settings → Automatic sessions**, adjust the Grinding timers separately from the shared Gathering, Farming and crafting timers. These activities pause after five idle minutes and end ten minutes later by default. On Windows, use **Settings → Global shortcuts** to assign keys for pausing, resuming and ending these sessions during play.
 
@@ -64,6 +63,10 @@ Loot Tracker reads Black Desert network traffic on your computer to detect drops
 History and settings stay on your computer under `%LOCALAPPDATA%\LootTracker` on Windows or `$XDG_DATA_HOME/loot-tracker` on Linux (usually `~/.local/share/loot-tracker`).
 
 Plugins are optional. Only install signed plugins you trust. They run with your computer account’s access to files, regardless of which recorder data they request. Restart Loot Tracker to apply changes.
+
+Open **Settings → Plugins** and hover over **Event access** to see the data each plugin requests. Automatic plugin updates cannot change these permissions. Plugins with membership access can refresh guild information during play.
+
+Town storage balances are tracked only while an enabled plugin requests them. To clear those balances, disable every plugin with **Storage access** and restart Loot Tracker. Your crafting and session history stay intact.
 
 ## Optional Garmoth uploads
 

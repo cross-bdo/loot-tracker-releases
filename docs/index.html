@@ -34,7 +34,7 @@
 </div>
 <small>Windows x64 or Linux x86-64 <span>·</span> No tracker account required</small>
 <p class="setup-link"><a href="#setup">Check requirements and first-run permissions ↓</a></p>
-<p class="news"><a href="#setup">New in 1.0.29 · Earlier character recognition and clearer plugin permissions ↓</a></p>
+<p class="news"><a href="#setup">New in 1.0.30 · Start tracking while you’re already playing ↓</a></p>
 </div></section>
 <section class="wrap preview" id="preview">
 <div class="caption"><h2>Overview</h2><span class="sample">Sample data · Last 7 days</span></div>
@@ -102,10 +102,10 @@
 <section id="setup"><div class="wrap split"><div><p class="label">Getting started</p><h2>Before your first run</h2>
 <p>Download one file for your platform and keep it in a folder where you can save changes. Use that file each time you open Loot Tracker.</p>
 <p>The first launch can take a little longer. On Windows, the dashboard opens while the recorder connects.</p>
-<h3>What’s new in 1.0.29</h3>
-<p>Loot Tracker can recognize your character when you enter the world, before you earn XP. This helps keep nearby players’ activity out of your session.</p>
-<p>Open <strong>Settings → Plugins</strong> to review the recorder data each plugin requests. Hover over <strong>Event access</strong> to see the categories. Automatic plugin updates cannot change these permissions.</p>
-<p><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.29">Read the release notes ↗</a></p></div>
+<h3>What’s new in 1.0.30</h3>
+<p>Already in Black Desert? Open Loot Tracker and keep playing. A loot pickup into your own inventory or matching character updates can identify your active character before your next XP gain. You don’t need to switch characters or sign in again.</p>
+<p>Recognition may take longer while you’re idle. Tracking starts when the recorder connects, so drops from earlier in your run won’t appear.</p>
+<p><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.30">Read the release notes ↗</a></p></div>
 <div><h3>Windows x64 · 82.8 MB</h3><p>Double-click <code>LootTracker.exe</code>. Windows may show an unknown publisher warning because the app is unsigned. Approve the administrator prompt to install or update the recorder.</p>
 <p>You can open the tracker before starting Black Desert. Enable <strong>Start with Windows</strong> in Settings to launch it in the system tray at sign-in.</p>
 <h3>Linux x86-64 · 113 MB</h3><p>Allow execution in file properties or run the command below in your download folder. Open the file and approve the recorder permission.</p>
@@ -114,7 +114,8 @@
 <h3>In Black Desert</h3><p>A recognized trash pickup, gather or crop starts a session automatically. <strong>Live session</strong> shows your current activity. When you stop, choose <strong>Resume</strong> to continue the last Grinding, Gathering, Farming or crafting session.</p>
 <h3>On-screen panels</h3><p>Windows includes the overlay. On Linux the overlay needs the separate Omarchy plugin. The dashboard and tracking work without it.</p><p>In Settings → Game overlay, choose which panels to show. Turn on <strong>Unlock to move</strong> to position loot and XP independently, even between sessions. Lock them again when done. Hidden panels still track data.</p></div></div></section>
 <section class="wrap split" id="faq"><h2>Common questions</h2><div>
-<details><summary>When does Loot Tracker save town storage balances?</summary><p>Only while an enabled plugin requests them. To clear the saved balances, disable all plugins with <strong>Storage access</strong> in <strong>Settings → Plugins</strong> and restart Loot Tracker. Your crafting and session history stay intact.</p><p>Plugins are optional. Only install signed plugins you trust. They run with your computer account’s access to files, regardless of which recorder data they request.</p></details>
+<details><summary>What can plugins see?</summary><p>Open <strong>Settings → Plugins</strong> and hover over <strong>Event access</strong> to see the recorder data each plugin requests. Automatic plugin updates cannot change these permissions. Plugins that request membership updates can refresh guild information during play.</p><p>Plugins are optional. Only install signed plugins you trust. They run with your computer account’s access to files, regardless of which recorder data they request.</p></details>
+<details><summary>When does Loot Tracker save town storage balances?</summary><p>Only while an enabled plugin requests them. To clear the saved balances, disable all plugins with <strong>Storage access</strong> in <strong>Settings → Plugins</strong> and restart Loot Tracker. Your crafting and session history stay intact.</p></details>
 <details><summary>How do I pause or end a session?</summary><p>Use the controls in <strong>Live session</strong>. On Windows, open <strong>Settings → Global shortcuts</strong>, select a shortcut and press your preferred combination. One shortcut toggles pause and resume. The other ends the session. Both work during Grinding, Gathering, Farming and crafting while the game has focus.</p><p>Adjust idle timers under <strong>Settings → Automatic sessions</strong>. By default, Gathering, Farming and crafting pause after five idle minutes and end ten minutes later.</p></details>
 <details><summary>When does a fishing session end?</summary><p>Fishing stays open across breaks until you sell fish or select <strong>Finish session</strong>. Only recorded fishing time counts toward the duration. A dash means timing is unavailable. Those sessions still count toward earnings but are excluded from hourly rates.</p></details>
 <details><summary>Which fish count toward my total?</summary><p>Kept fish count whether they go into your inventory or fish tank. Automatically discarded fish are excluded. Bonus rewards and XP appear separately.</p></details>
