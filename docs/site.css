@@ -33,16 +33,17 @@ h2{font-size:clamp(28px,3vw,40px);line-height:1.18;letter-spacing:-.04em;font-we
 footer a{color:var(--gold);font-size:14px}
 .screen{display:block;width:100%;height:auto;border-radius:15px;border:1px solid #393d56;box-shadow:0 18px 65px #0005}
 .sample{margin-top:11px;text-align:center}
-.setup-link{font-size:14px;margin-top:6px;color:#e3e1f1}
-.setup-link a{text-decoration:underline;text-underline-offset:3px}
 .news{margin-top:18px;font-size:15px;font-weight:600}
 .news a,.split p a{color:var(--gold)}
 .news a:hover,.split p a:hover{text-decoration:underline}
 
-.features,.split{display:grid;gap:5%;padding:72px 0 90px}
-.features{grid-template-columns:repeat(3,1fr)}
+.split{display:grid;gap:5%;padding:72px 0 90px}
+.screens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 36px;padding:8px 0 72px}
+.screens article{scroll-margin:20px}
+.screens h3{margin-top:16px}
+.clock{display:block;margin-top:18px;max-width:100%;height:auto}
+@media(max-width:760px){.screens{grid-template-columns:1fr;gap:32px;padding-bottom:48px}}
 h3{font-size:21px;font-weight:600;letter-spacing:-.5px}
-article h3:before{content:"";background:var(--gold);display:block;height:2px;width:32px;margin-bottom:16px}
 article p,.split p:not(.label){color:var(--muted);margin:10px 0 0}
 .split{grid-template-columns:40% 55%}
 .split>div{min-width:0}
@@ -56,12 +57,12 @@ details:first-child{padding-top:0}
 summary{cursor:pointer;list-style:none;font-size:18px;font-weight:550}
 summary::-webkit-details-marker{display:none}
 summary:after{content:"+";float:right;color:var(--gold)}
-details[open] summary:after{content:"Ã¢Ë†â€™"}
+details[open] summary:after{content:"−"}
 footer{border-top:1px solid var(--line);padding:28px 0}
 @media(min-width:941px) and (max-width:1150px){nav{gap:14px}}
 @media(max-width:940px){
 .sections{order:3;flex:0 0 100%;justify-content:space-between}
-.features,.split{grid-template-columns:1fr;gap:32px;padding:50px 0}
+.split{grid-template-columns:1fr;gap:32px;padding:50px 0}
 .hero{background-image:linear-gradient(0deg,#090a12 2%,#090a12ee 46%,transparent 90%),url(horizon.jpg);background-size:cover,auto 65%;background-position:center,100% top;background-repeat:no-repeat}
 .hero .wrap{padding:190px 0 65px}
 footer div{align-items:flex-start;flex-direction:column;gap:10px}
@@ -86,9 +87,8 @@ small{font-size:13px}
 .skip{position:absolute;z-index:1;left:1rem;top:-8rem;padding:.65rem 1rem;background:#111827}
 .skip:focus{top:1rem}
 .sections{display:flex;align-items:center;gap:inherit;flex-wrap:wrap}
-@media(max-width:620px){.sections{display:grid;grid-template-columns:repeat(4,1fr);gap:0;text-align:center}}
+@media(max-width:620px){.sections{gap:12px}}
 .sections a{padding:6px 0}
-#live,#history,#gathering,#farming,#crafting,#fishing,#bosses{align-items:center;border-top:1px solid var(--line)}
 .caption .sample{margin:0;text-align:right}
 .preview-shot{position:relative;display:block;border-radius:15px;cursor:zoom-in}
 .expand{position:absolute;bottom:14px;right:14px;display:flex;align-items:center;gap:8px;
