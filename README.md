@@ -4,15 +4,19 @@ Compare silver per hour from grinding, gathering and farming in Black Desert, re
 
 [See the dashboard and setup guide](https://cross-bdo.github.io/loot-tracker-releases/) · [All releases](https://github.com/cross-bdo/loot-tracker-releases/releases)
 
-## New in [1.0.28](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.28)
+## New in [1.0.29](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.29)
+
+- Loot Tracker can recognize your character as you enter the world, before your first XP gain. This helps keep nearby players’ activity out of your session.
+- **Settings → Plugins** shows which recorder data each plugin requests. Hover over **Event access** to see the categories. Automatic plugin updates cannot change these permissions.
+- Town storage balances are tracked only while an enabled plugin requests them. To clear those balances, disable every plugin with **Storage access** and restart Loot Tracker. Your crafting and session history stay intact.
+
+## Explore the dashboard
 
 - **[Processing, Alchemy and Cooking](https://cross-bdo.github.io/loot-tracker-releases/#crafting)** show each session’s output, material costs, profit and XP. An asterisk flags incomplete values.
 - **Turn-ins** lists Imperial boxes, payouts and seals. When the tracker knows the box contents, it compares the payout with their after-tax market value.
 - **Quests** lists rewards by time. Their value counts toward Overview earnings and stays separate from your grind and crafting totals.
-- **[Bosses](https://cross-bdo.github.io/loot-tracker-releases/#bosses)** and **[Fishing](https://cross-bdo.github.io/loot-tracker-releases/#fishing)** now group sessions by date. Select a date to see its totals. Boss loot includes currency rewards and Advice of Valks.
+- **[Bosses](https://cross-bdo.github.io/loot-tracker-releases/#bosses)** and **[Fishing](https://cross-bdo.github.io/loot-tracker-releases/#fishing)** group sessions by date. Select a date to see its totals. Boss loot includes currency rewards and Advice of Valks.
 - **Loot valuation** accounts for NPC exchanges. Market prices come directly from Pearl Abyss, with cached values available during maintenance.
-
-## Explore the dashboard
 
 - **[Farming](https://cross-bdo.github.io/loot-tracker-releases/#farming)** shows crops bred and harvested, Farming XP as a percentage of a level, mole encounters and their rewards.
 - **[Fishing](https://cross-bdo.github.io/loot-tracker-releases/#fishing)** stays open across breaks. Sell fish or choose **Finish session** to close it. Tracking also covers fish caught by hand and sales from both inventory and the fish tank.
@@ -58,6 +62,8 @@ Choose **Update after session** and leave the tracker open until the session end
 Loot Tracker reads Black Desert network traffic on your computer to detect drops, crafting batches, quest rewards, gather locations, energy use, catches, fish sales, kills, XP and loot conditions. On Windows, it may briefly read the game screen at startup to check the loot-scroll timer. It contacts external services for updates, prices and item information.
 
 History and settings stay on your computer under `%LOCALAPPDATA%\LootTracker` on Windows or `$XDG_DATA_HOME/loot-tracker` on Linux (usually `~/.local/share/loot-tracker`).
+
+Plugins are optional. Only install signed plugins you trust. They run with your computer account’s access to files, regardless of which recorder data they request. Restart Loot Tracker to apply changes.
 
 ## Optional Garmoth uploads
 
