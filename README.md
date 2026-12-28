@@ -4,9 +4,9 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.33](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.33)
+## New in [1.0.37](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.37)
 
-Fixed an issue that could inflate kill counts and add extra waves to zone events.
+You can install plugins with an access key. When you split a grind session, each part now shows its own zone name.
 
 ## Get started
 
@@ -16,6 +16,10 @@ Save the download in a writable folder. Open it before or during play to track n
 - **Linux** — Allow execution in file properties or run `chmod +x LootTracker-linux-x86_64`. Open the file and approve the recorder permission. You’ll need Proton or Wine, X11 or XWayland, graphics libraries, `pkexec` and `setcap`. The overlay requires the Omarchy plugin.
 
 To update between runs, choose **Settings → Software updates → Update after session**. Your history and settings carry over.
+
+## Have a plugin key?
+
+Open **Settings → Plugins → Install with key**. Paste your key, choose **Review plugin** and check the permissions. Select **Install plugin**, then **Restart now**. Leave **Auto-update** on to receive future versions.
 
 ## Privacy and permissions
 

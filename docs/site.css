@@ -48,7 +48,7 @@ article p,.split p:not(.label){color:var(--muted);margin:10px 0 0}
 .split{grid-template-columns:40% 55%}
 .split>div{min-width:0}
 .split .label{margin-bottom:18px}
-p+h3{margin-top:30px}
+p+h3,.clock+h3{margin-top:30px}
 #setup{background:#10111e;border-block:1px solid var(--line)}
 code,pre{font:14px/1.6 Consolas,monospace;color:#e6def9;overflow-wrap:anywhere}
 pre{background:#090a12;border:1px solid var(--line);border-radius:8px;padding:14px;white-space:pre-wrap}
