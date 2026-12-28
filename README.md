@@ -4,9 +4,9 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.37](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.37)
+## New in [1.0.39](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.39)
 
-You can install plugins with an access key. When you split a grind session, each part now shows its own zone name.
+Fishing now records catches that give only bonus items, even when you earn no XP. This applies to new catches. You can also install plugins that request access to your family’s knowledge.
 
 ## Get started
 
