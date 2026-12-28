@@ -4,9 +4,9 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.41](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.41)
+## New in [1.0.42](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.42)
 
-Installed a plugin from a file? Adding a key for updates now keeps the dashboard open if the plugin is unchanged. Replacing an older plugin may briefly refresh the dashboard. Your tracking session continues.
+Open **Settings → Plugins** and choose **Check for updates**. This installs signed updates for enabled plugins with **Auto-update** on. Automatic checks still run every six hours.
 
 ## Get started
 
