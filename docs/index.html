@@ -33,7 +33,7 @@
 <a class="button linux" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64"><svg aria-hidden="true" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Linux</a>
 </div>
 <small>Windows x64 or Linux x86-64 <span>·</span> No tracker account required</small>
-<p class="news"><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.42">New in 1.0.42 · Check for plugin updates anytime ↗</a></p>
+<p class="news"><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.43">New in 1.0.43 · See which silver totals are estimates ↗</a></p>
 </div></section>
 <section class="wrap preview" id="preview">
 <div class="caption"><h2>Explore the dashboard</h2><span class="sample">Sample data</span></div>
@@ -46,7 +46,7 @@
 <article id="live">
 <a class="preview-shot" data-title="Live session" href="session.png" aria-label="Enlarge Live session screenshot"><img class="screen" src="session.png" alt="Live Event Horizon session with hourly rates, XP gained, Agris usage, a pace chart, item values and zone events" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
 <h3>Live session</h3>
-<p>Follow kills, XP and silver per hour while you play.</p>
+<p>Follow kills, XP and silver per hour. Double-click a drop to check its price.</p>
 </article>
 <article id="history">
 <a class="preview-shot" data-title="Grinding" href="history.png" aria-label="Enlarge Grinding screenshot"><img class="screen" src="history.png" loading="lazy" alt="Sample grind sessions grouped by date, showing duration, trash per hour, silver per hour and total silver" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
@@ -100,6 +100,7 @@
 <p>Open the file and approve the recorder permission. You’ll need Proton or Wine, X11 or XWayland, graphics libraries, <code>pkexec</code> and <code>setcap</code>. Only the overlay requires the Omarchy plugin.</p>
 </div></div></section>
 <section class="wrap split" id="faq"><h2>Common questions</h2><div>
+<details><summary>What does the asterisk next to a silver total mean?</summary><p>The total is an estimate. It excludes items with no price and includes the last known prices for items awaiting a refresh. Open <strong>Economy</strong> to review prices or set your own for all sessions.</p></details>
 <details><summary>How do I manage sessions?</summary><p>Open <strong>Live session</strong> to pause, resume or end a run. Adjust idle timers in <strong>Settings → Automatic sessions</strong>. For fishing, keep the tracker open when selling or choose <strong>Finish session</strong>.</p></details>
 <details><summary>Which bosses are included?</summary><p>Check <strong>Bosses</strong> for supported Dark Rifts, world and field bosses, Land of the Morning Light bosses and guild raids. Vell and Garmoth are excluded.</p></details>
 <details><summary>What does the app access?</summary><p>The recorder reads Black Desert network traffic on your computer. On Windows, it may briefly read the game screen at startup to check your loot scroll.</p><p>History and settings stay on your computer. The app checks online for updates, prices and item information. You choose whether to upload a session to Garmoth.</p></details>

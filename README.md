@@ -4,9 +4,9 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.42](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.42)
+## New in [1.0.43](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.43)
 
-Open **Settings → Plugins** and choose **Check for updates**. This installs signed updates for enabled plugins with **Auto-update** on. Automatic checks still run every six hours.
+An asterisk marks estimated silver totals and hourly rates. Open **Economy** to find missing or outdated prices, or double-click a drop or material in a live or past session to check its price. Manual prices apply to all sessions.
 
 ## Get started
 
@@ -19,7 +19,7 @@ To update Loot Tracker, open **Settings → Software updates**. Choose **Update 
 
 ## Have a plugin key?
 
-Open **Settings → Plugins → Install with key**. Paste your key, choose **Review plugin** and check the permissions. Confirm with **Install plugin**, **Replace plugin** or **Save key**, whichever appears. Leave **Auto-update** on for future versions.
+Open **Settings → Plugins → Install with key**. Paste your key, choose **Review plugin** and check the permissions. Confirm with **Install plugin**, **Replace plugin** or **Save key**, whichever appears. Leave **Auto-update** on for checks every six hours. **Check for updates** runs the same check now.
 
 ## Privacy and permissions
 
