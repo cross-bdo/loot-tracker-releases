@@ -4,9 +4,9 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.40](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.40)
+## New in [1.0.41](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.41)
 
-Install, update, enable or disable plugins without restarting Loot Tracker. Replacing an older plugin may briefly refresh the dashboard. Your tracking session continues.
+Installed a plugin from a file? Adding a key for updates now keeps the dashboard open if the plugin is unchanged. Replacing an older plugin may briefly refresh the dashboard. Your tracking session continues.
 
 ## Get started
 
@@ -19,7 +19,7 @@ To update Loot Tracker, open **Settings → Software updates**. Choose **Update 
 
 ## Have a plugin key?
 
-Open **Settings → Plugins → Install with key**. Paste your key, choose **Review plugin** and check the permissions. Select **Install plugin**. Leave **Auto-update** on to receive future versions.
+Open **Settings → Plugins → Install with key**. Paste your key, choose **Review plugin** and check the permissions. Confirm with **Install plugin**, **Replace plugin** or **Save key**, whichever appears. Leave **Auto-update** on for future versions.
 
 ## Privacy and permissions
 
