@@ -4,9 +4,10 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.43](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.43)
+## New in [1.0.44](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.44)
 
-An asterisk marks estimated silver totals and hourly rates. Open **Economy** to find missing or outdated prices, or double-click a drop or material in a live or past session to check its price. Manual prices apply to all sessions.
+- **Bosses** now includes Dark Bonghwang. Collect rewards one by one, all at once or in any combination and see each item in your loot breakdown.
+- **Grinding** keeps transfers out of your loot totals even when an identical drop arrives at the same time. Live pace and history refresh more smoothly, with corrections for late Agris and loot scroll updates.
 
 ## Get started
 
