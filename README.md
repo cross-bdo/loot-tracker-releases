@@ -4,10 +4,12 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.44](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.44)
+## New in [1.0.45](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.45)
 
-- **Bosses** now includes Dark Bonghwang. Collect rewards one by one, all at once or in any combination and see each item in your loot breakdown.
-- **Grinding** keeps transfers out of your loot totals even when an identical drop arrives at the same time. Live pace and history refresh more smoothly, with corrections for late Agris and loot scroll updates.
+- **Alchemy, Cooking and Processing** use full market prices for materials. If you enable market tax, it applies only to sales. Saved sessions use the corrected profit calculation too.
+- **Grinding** now recognizes Aetherion Castle. Garmoth uploads support 104 grind spots. If a drop matches several spots, choose the right one before sending.
+- **Item names and icons** load again after temporary lookup failures.
+- **Windows** users can drag the dashboard to the top of the screen to maximize it or to either side to snap it into place.
 
 ## Get started
 
