@@ -4,19 +4,19 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.45](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.45)
+## New in [1.0.51](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.51)
 
-- **Alchemy, Cooking and Processing** use full market prices for materials. If you enable market tax, it applies only to sales. Saved sessions use the corrected profit calculation too.
-- **Grinding** now recognizes Aetherion Castle. Garmoth uploads support 104 grind spots. If a drop matches several spots, choose the right one before sending.
-- **Item names and icons** load again after temporary lookup failures.
-- **Windows** users can drag the dashboard to the top of the screen to maximize it or to either side to snap it into place.
+- **Insights** compares kills per minute across runs at the same spot with the same class. It leaves out known events and highlights a slow stretch to review.
+- **Loot scroll alerts** warn you when you collect trash with your scroll off. The on-screen warning and voice alert start enabled. Adjust them separately in **Settings → Loot scroll off**.
+- **Fishing** now records Silver Beltfish and shows more catch locations for fish you sell, including Family Dispatch fish. Estimated origins are marked.
+- **Crafting** shows profit compared with selling your materials after tax. When all prices are known, you can also see profit if you bought the materials at full price. The overlay counts boxes as you pack them for Imperial delivery.
 
 ## Get started
 
 Save the download in a writable folder. Open it before or during play to track new activity.
 
-- **Windows** — Double-click `LootTracker.exe`. Windows may warn about an unknown publisher. Approve the administrator prompt to install the recorder.
-- **Linux** — Allow execution in file properties or run `chmod +x LootTracker-linux-x86_64`. Open the file and approve the recorder permission. You’ll need Proton or Wine, X11 or XWayland, graphics libraries, `pkexec` and `setcap`. The overlay requires the Omarchy plugin.
+- **Windows** — Double-click `LootTracker.exe`. Windows may warn about an unknown publisher and ask for administrator approval to install or update the recorder.
+- **Linux** — Allow execution in file properties or run `chmod +x LootTracker-linux-x86_64`. Open the file and approve the recorder permission. You’ll need Proton or Wine, X11 or XWayland, graphics libraries, `pkexec` and `setcap`. The overlay requires the Omarchy plugin. Voice alerts use `pw-play`, `paplay` or `aplay`.
 
 To update Loot Tracker, open **Settings → Software updates**. Choose **Update and restart** between runs or **Update after session** during a run. Your history and settings carry over.
 
