@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "platform": "PC",
+  "region": "EU",
+  "utc_offset_minutes": 60,
+  "days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "rows": {
+    "00:15": [["Uturi", "Kutum"], ["Sangoon", "Karanda"], ["Golden Pig King", "Kzarka"], ["Uturi", "Nouver"], ["Golden Pig King", "Karanda"], ["Bulgasal", "Kzarka"], ["Bulgasal", "Nouver"]],
+    "02:00": [["Sangoon", "Karanda"], null, null, ["Golden Pig King", "Kzarka"], ["Bulgasal", "Nouver"], ["Uturi", "Offin"], ["Golden Pig King", "Kutum"]],
+    "12:00": [["Sangoon", "Nouver"], ["Bulgasal", "Kutum"], ["Sangoon", "Karanda"], null, ["Uturi", "Kutum"], ["Golden Pig King", "Nouver"], ["Uturi", "Kzarka"]],
+    "14:00": [["Garmoth"], ["Garmoth"], ["Garmoth"], ["Garmoth"], ["Garmoth"], ["Garmoth"], ["Garmoth"]],
+    "16:00": [["Uturi", "Kutum"], ["Golden Pig King", "Nouver"], ["Bulgasal", "Offin"], ["Sangoon", "Karanda"], ["Bulgasal", "Kzarka"], null, ["Vell"]],
+    "18:00": [["Rawr-Rawr"], ["Rawr-Rawr"], ["Rawr-Rawr"], ["Rawr-Rawr"], ["Rawr-Rawr"], ["Rawr-Rawr"], ["Rawr-Rawr"]],
+    "19:00": [["Golden Pig King", "Nouver"], ["Uturi", "Kzarka"], ["Vell"], ["Bulgasal", "Kutum"], ["Sangoon", "Offin"], ["Sangoon", "Karanda"], null],
+    "19:15": [null, null, null, null, null, null, ["Garmoth"]],
+    "22:15": [["Bulgasal", "Kzarka"], ["Quint", "Muraka"], ["Uturi", "Nouver"], ["Quint", "Muraka"], ["Golden Pig King", "Kutum"], null, ["Sangoon", "Karanda"]],
+    "23:15": [["Garmoth"], ["Garmoth"], ["Garmoth"], ["Garmoth"], ["Garmoth"], null, ["Garmoth"]]
+  }
+}

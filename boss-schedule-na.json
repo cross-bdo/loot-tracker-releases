@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "platform": "PC",
+  "region": "NA",
+  "timezone": "America/Los_Angeles",
+  "summer_utc": [["2026-03-05T13:00Z", "2026-10-29T13:00Z"]],
+  "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "rows": {
+    "00:00": [["Golden Pig King", "Kzarka"], ["Sangoon", "Nouver"], ["Golden Pig King", "Kutum"], ["Bulgasal", "Karanda"], ["Uturi", "Kzarka"], ["Bulgasal", "Nouver"], ["Sangoon", "Offin"]],
+    "10:00": [["Uturi", "Nouver"], ["Golden Pig King", "Kutum"], ["Bulgasal", "Nouver"], ["Sangoon", "Kzarka"], ["Bulgasal", "Karanda"], ["Uturi", "Kzarka"], ["Golden Pig King", "Kutum"]],
+    "12:00": [["Garmoth"], ["Garmoth"], ["Garmoth"], ["Garmoth"], ["Garmoth"], ["Garmoth"], ["Garmoth"]],
+    "14:00": [null, null, null, ["Quint", "Muraka"], ["Sangoon", "Kutum"], null, ["Vell"]],
+    "16:00": [["Rawr-Rawr"], ["Rawr-Rawr"], ["Rawr-Rawr"], ["Rawr-Rawr"], ["Rawr-Rawr"], ["Rawr-Rawr"], ["Rawr-Rawr"]],
+    "17:00": [["Sangoon", "Karanda"], ["Bulgasal", "Kzarka"], ["Vell"], ["Uturi", "Offin"], ["Golden Pig King", "Nouver"], ["Quint", "Muraka"], ["Garmoth"]],
+    "20:15": [["Golden Pig King", "Kutum"], ["Sangoon", "Nouver"], ["Sangoon", "Karanda"], ["Bulgasal", "Kutum"], ["Uturi", "Kzarka"], null, ["Uturi", "Karanda"]],
+    "21:15": [["Garmoth"], ["Garmoth"], ["Garmoth"], ["Garmoth"], ["Garmoth"], null, ["Garmoth"]],
+    "22:15": [["Bulgasal", "Offin"], ["Uturi", "Karanda"], ["Uturi", "Kzarka"], ["Golden Pig King", "Nouver"], ["Sangoon", "Karanda"], ["Golden Pig King", "Kutum"], ["Bulgasal", "Nouver"]]
+  }
+}
