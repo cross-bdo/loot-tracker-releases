@@ -4,11 +4,17 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.58](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.58)
+## New in [1.0.59](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.59)
+
+Combat XP tracking works again after the December 31 game update. Open **Live session** to see how much XP you’ve gained and your hourly rate.
+
+Loot Tracker now checks for signed tracking fixes when it connects and every hour after that. It applies them automatically, so some game updates no longer require a new app download. Offline, it uses the latest verified version available on your computer.
+
+## Also in [1.0.58](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.58)
 
 After the December 31 Black Desert update, Loot Tracker can again record monster kills, loot, loot scroll changes and Agris spending. This release also updates tracking for fishing, gathering, farming, crafting and storage.
 
-If you start tracking mid-grind, the first Agris cost may be missing. New sessions may also lack combat XP, gathering minigames and mole events. If a plugin shows outdated workers, nodes or rented houses, switch channels with the tracker running.
+If you start tracking mid-grind, the first Agris cost may be missing. New sessions may also lack gathering minigames and mole events. If a plugin shows outdated workers, nodes or rented houses, switch channels with the tracker running.
 
 ## Also in [1.0.57](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.57)
 
@@ -30,7 +36,7 @@ Compatible plugins can show worker assignments, nodes and rented houses. Keep Lo
 
 ## Get started
 
-Save the download in a writable folder. Open it before or during play to track new activity.
+Save the download in a writable folder. Open it before or during play to track new activity. For the most complete Agris totals, start tracking before your first kill.
 
 - **Windows** — Double-click `LootTracker.exe`. Windows may warn about an unknown publisher and ask for administrator approval to install or update the recorder.
 - **Linux** — Allow execution in file properties or run `chmod +x LootTracker-linux-x86_64`. Open the file and approve the recorder permission. You’ll need Proton or Wine, X11 or XWayland, graphics libraries, `pkexec` and `setcap`. The overlay requires the Omarchy plugin. Voice alerts use `pw-play`, `paplay` or `aplay`.
@@ -43,7 +49,9 @@ Open **Settings → Plugins → Install with key**. Paste your key, choose **Rev
 
 ## Privacy and permissions
 
-Loot Tracker reads Black Desert network traffic locally. On Windows, it may briefly read the game screen at startup to check your loot scroll. History and settings stay on your computer. For grinding, the tracker saves the area name without coordinates. It reads item details from your installed game and checks online for prices, boss schedules, updates and the plugin publisher list. The list check sends no player details, plugin names or access keys. Missing details and artwork may come from BDO Codex. You choose whether to upload a session to Garmoth.
+Loot Tracker reads Black Desert network traffic locally. On Windows, it may briefly read the game screen at startup to check your loot scroll. History and settings stay on your computer. For grinding, the tracker saves the area name without coordinates. You choose whether to upload a session to Garmoth.
+
+Loot Tracker reads item details from your installed game. Missing details and artwork may come from BDO Codex. It checks online for prices, boss schedules, app updates, tracking fixes and the plugin publisher list. Checks for tracking fixes and the publisher list send no player details, session data, plugin names or access keys.
 
 Plugins are optional and can access files available to your user account. Install only plugins you trust. Review their requested data in **Settings → Plugins**.
 
