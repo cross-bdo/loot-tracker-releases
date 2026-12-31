@@ -4,9 +4,13 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.61](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.61)
+## New in [1.0.62](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.62)
 
-Update the app to 1.0.61 for the latest tracking fixes after the Black Desert update. Earlier versions can’t apply these fixes automatically.
+- **Gathering** shows Mystery Crystal Chest rewards separately from Afuaru loot. Your silver total accounts for the Gold Keys you spent.
+- Loot Tracker recognizes more Afuaru encounters and refreshes corrected results while your gathering session is open.
+- **Bosses** now includes items collected alongside large silver payouts and the full quantity of stacked Advice of Valks.
+
+## Also in [1.0.61](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.61)
 
 - Gathering sessions show minigame attempts and energy spent again.
 - Fishing records sales and Trading level changes more reliably.
