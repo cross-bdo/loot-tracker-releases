@@ -4,7 +4,15 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.60](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.60)
+## New in [1.0.61](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.61)
+
+Update the app to 1.0.61 for the latest tracking fixes after the Black Desert update. Earlier versions can’t apply these fixes automatically.
+
+- Gathering sessions show minigame attempts and energy spent again.
+- Fishing records sales and Trading level changes more reliably.
+- Loot tracking has improved during busy fights. Compatible plugins can also follow equipment changes, worker jobs, node investments and housing updates more reliably.
+
+## Also in [1.0.60](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.60)
 
 Update to 1.0.60 to receive automatic tracking fixes from a second approved maintainer. Version 1.0.59 skips fixes signed by the new maintainer and keeps its last verified tracking data. No settings changes are needed.
 
@@ -18,7 +26,7 @@ Loot Tracker now checks for signed tracking fixes when it connects and every hou
 
 After the December 31 Black Desert update, Loot Tracker can again record monster kills, loot, loot scroll changes and Agris spending. This release also updates tracking for fishing, gathering, farming, crafting and storage.
 
-If you start tracking mid-grind, the first Agris cost may be missing. New sessions may also lack gathering minigames and mole events. If a plugin shows outdated workers, nodes or rented houses, switch channels with the tracker running.
+If you start tracking mid-grind, the first Agris cost may be missing. Farming sessions may omit mole events. If a plugin shows outdated workers, nodes or rented houses, switch channels with the tracker running.
 
 ## Also in [1.0.57](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.57)
 
