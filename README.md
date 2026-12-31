@@ -4,7 +4,15 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.55](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.55)
+## New in [1.0.56](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.56)
+
+Loot Tracker checks a signed list of plugin publishers. New approvals take effect without another app update. If a publisher loses permission to provide a plugin, the tracker disables the plugin but keeps it installed with its settings. The dashboard may restart. Offline, the tracker uses the last verified list.
+
+If the publisher is authorized again, open **Settings → Plugins**, review the plugin and turn **Enabled** back on.
+
+Compatible plugins can now show changes to worker assignments, nodes and rented houses without waiting for a channel switch. Keep Loot Tracker running to record deliveries.
+
+## Also in [1.0.55](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.55)
 
 - Market prices refresh after four hours. To check sooner, open **Economy**, select an automatically priced market item and choose **Refresh price**. Order checks run one item per minute. A failed check keeps the previous price.
 - With **Settings → Market → Use NPC prices at market floor** enabled, items at the market minimum keep their NPC value until a new order check shows a change.
@@ -21,11 +29,11 @@ To update Loot Tracker, open **Settings → App → Software updates**. Choose *
 
 ## Have a plugin key?
 
-Open **Settings → Plugins → Install with key**. Paste your key, choose **Review plugin** and check the permissions. Confirm with **Install plugin**, **Replace plugin** or **Save key**, whichever appears. Leave **Auto-update** on for checks every six hours. **Check for updates** runs the same check now.
+Open **Settings → Plugins → Install with key**. Paste your key, choose **Review plugin** and check the permissions. Confirm with **Install plugin**, **Replace plugin** or **Save key**, whichever appears. Leave **Auto-update** on for checks every six hours. **Check for updates** checks the publisher list and available updates now.
 
 ## Privacy and permissions
 
-Loot Tracker reads Black Desert network traffic locally. On Windows, it may briefly read the game screen at startup to check your loot scroll. History and settings stay on your computer. For grinding, the tracker saves the area name without coordinates. It reads item details from your installed game and checks online for prices, boss schedules and updates. Missing details and artwork may come from BDO Codex. You choose whether to upload a session to Garmoth.
+Loot Tracker reads Black Desert network traffic locally. On Windows, it may briefly read the game screen at startup to check your loot scroll. History and settings stay on your computer. For grinding, the tracker saves the area name without coordinates. It reads item details from your installed game and checks online for prices, boss schedules, updates and the plugin publisher list. The list check sends no player details, plugin names or access keys. Missing details and artwork may come from BDO Codex. You choose whether to upload a session to Garmoth.
 
 Plugins are optional and can access files available to your user account. Install only plugins you trust. Review their requested data in **Settings → Plugins**.
 
