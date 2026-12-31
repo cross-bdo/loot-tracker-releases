@@ -4,7 +4,11 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.59](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.59)
+## New in [1.0.60](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.60)
+
+Update to 1.0.60 to receive automatic tracking fixes from a second approved maintainer. Version 1.0.59 skips fixes signed by the new maintainer and keeps its last verified tracking data. No settings changes are needed.
+
+## Also in [1.0.59](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.59)
 
 Combat XP tracking works again after the December 31 game update. Open **Live session** to see how much XP you’ve gained and your hourly rate.
 
