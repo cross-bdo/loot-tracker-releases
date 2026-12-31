@@ -4,7 +4,13 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.57](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.57)
+## New in [1.0.58](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.58)
+
+After the December 31 Black Desert update, Loot Tracker can again record monster kills, loot, loot scroll changes and Agris spending. This release also updates tracking for fishing, gathering, farming, crafting and storage.
+
+If you start tracking mid-grind, the first Agris cost may be missing. New sessions may also lack combat XP, gathering minigames and mole events. If a plugin shows outdated workers, nodes or rented houses, switch channels with the tracker running.
+
+## Also in [1.0.57](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.57)
 
 When Black Desert refreshes storage for one town, compatible plugins now keep showing items from other towns. If any towns are already missing, start Black Desert with Loot Tracker running to reload the full list.
 
@@ -14,7 +20,7 @@ Loot Tracker checks a signed list of plugin publishers. New approvals take effec
 
 If the publisher is authorized again, open **Settings → Plugins**, review the plugin and turn **Enabled** back on.
 
-Compatible plugins can now show changes to worker assignments, nodes and rented houses without waiting for a channel switch. Keep Loot Tracker running to record deliveries.
+Compatible plugins can show worker assignments, nodes and rented houses. Keep Loot Tracker running to record deliveries.
 
 ## Also in [1.0.55](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.55)
 
