@@ -4,7 +4,11 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.56](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.56)
+## New in [1.0.57](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.57)
+
+When Black Desert refreshes storage for one town, compatible plugins now keep showing items from other towns. If any towns are already missing, start Black Desert with Loot Tracker running to reload the full list.
+
+## Also in [1.0.56](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.56)
 
 Loot Tracker checks a signed list of plugin publishers. New approvals take effect without another app update. If a publisher loses permission to provide a plugin, the tracker disables the plugin but keeps it installed with its settings. The dashboard may restart. Offline, the tracker uses the last verified list.
 
@@ -15,7 +19,7 @@ Compatible plugins can now show changes to worker assignments, nodes and rented 
 ## Also in [1.0.55](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.55)
 
 - Market prices refresh after four hours. To check sooner, open **Economy**, select an automatically priced market item and choose **Refresh price**. Order checks run one item per minute. A failed check keeps the previous price.
-- With **Settings → Market → Use NPC prices at market floor** enabled, items at the market minimum keep their NPC value until a new order check shows a change.
+- With **Settings → Market → Use NPC prices at market floor** enabled, Loot Tracker uses the NPC price when at least 10 units are listed at the minimum price and there are no buy orders. It keeps that value until an order check shows a change.
 - Compatible plugins can show Family Dispatch Storage, workers and deliveries, discovered nodes, housing and available contribution points.
 
 ## Get started
