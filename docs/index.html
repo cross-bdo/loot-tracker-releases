@@ -33,7 +33,7 @@
 <a class="button linux" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64"><svg aria-hidden="true" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Linux</a>
 </div>
 <small>Windows x64 or Linux x86-64 <span>·</span> No tracker account required</small>
-<p class="news"><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.63">New in 1.0.63 · Agris estimates for each run and better-timed loot scroll reminders ↗</a></p>
+<p class="news"><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.64">New in 1.0.64 · Battle scores in compatible plugins and a fix for item and monster names on Linux ↗</a></p>
 </div></section>
 <section class="wrap preview" id="preview">
 <div class="caption"><h2>Explore the dashboard</h2><span class="sample">Sample data</span></div>
@@ -110,6 +110,7 @@
 <p>In the same tab, turn on <strong>Game clock</strong> to see the in-game time and how long until day or night, even between sessions.</p>
 <img class="clock" src="game-clock.png" width="274" height="36" alt="At 22:00 in game, 40 real minutes remain until day">
 <h3 id="plugins">Plugins</h3>
+<p>Compatible plugins can show combat, objectives and scores. Start recording mid-battle and the scoreboard keeps any team totals Loot Tracker has already seen.</p>
 <p>Compatible plugins can show worker jobs, node investments, rented houses, Family Dispatch Storage and deliveries. If workers, nodes or houses look out of date, switch channels with the tracker running.</p>
 <p>Open <strong>Settings → Plugins</strong> to manage your plugins. To use a key, choose <strong>Install with key</strong>. Paste your key, review the permissions and confirm.</p>
 <p><strong>Check for updates</strong> refreshes the signed publisher list and installs available updates for enabled plugins with <strong>Auto-update</strong> on.</p>
@@ -135,7 +136,7 @@
 <details><summary>What does the app access?</summary><p>The recorder reads Black Desert network traffic on your computer. On Windows, it may briefly read the game screen at startup to check your loot scroll.</p><p>History and settings stay on your computer. For grinding, the tracker saves the area name without coordinates. You choose whether to upload a session to Garmoth.</p><p>Loot Tracker checks online for app updates, tracking fixes, prices, boss schedules and the plugin publisher list. Checks for tracking fixes and the publisher list send no player details, session data, plugin names or access keys. Missing item details and artwork may come from BDO Codex.</p></details>
 <details><summary>Why is storage empty in my plugin?</summary><p>After enabling a storage plugin, start Black Desert with Loot Tracker running to load storage contents. Keep the tracker open to record worker deliveries.</p></details>
 <details><summary>Why did Loot Tracker disable my plugin?</summary><p>Loot Tracker checks a signed publisher list. If a publisher loses permission to provide a plugin, Loot Tracker disables the plugin. It stays installed and keeps its settings. The dashboard may restart. Offline, the tracker uses the last verified list.</p><p>If the publisher is authorized again, open <strong>Settings → Plugins</strong>, review the plugin and turn <strong>Enabled</strong> back on.</p></details>
-<details><summary>Are plugins required?</summary><p>No. Install only plugins you trust. They can access files available to your user account. In <strong>Settings → Plugins</strong>, review which game data each plugin requests.</p></details>
+<details><summary>Are plugins required?</summary><p>No. Install only plugins you trust. They can access files available to your user account. In <strong>Settings → Plugins</strong>, review which game data each plugin requests.</p><p>On Windows, the optional live feed of incoming game messages stays off unless a separately authorized plugin requests it.</p></details>
 <details><summary>How do I update Loot Tracker?</summary><p>Open <strong>Settings → App → Software updates</strong>. Choose <strong>Update and restart</strong> between runs or <strong>Update after session</strong> during a run. For a scheduled update, leave the tracker open until the session ends. Your history and settings carry over.</p></details>
 </div></section></main>
 <footer><div class="wrap"><span>Independent project. Unaffiliated with Pearl Abyss or Garmoth.</span><a href="https://github.com/cross-bdo/loot-tracker-releases/blob/main/THIRD-PARTY.md">Third-party licenses ↗</a></div></footer>
