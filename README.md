@@ -4,7 +4,13 @@ Compare silver per hour, check crafting profit and review your boss drops. No tr
 
 **[Download for Windows x64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker.exe)** · **[Download for Linux x86-64](https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64)** · [See the dashboard](https://cross-bdo.github.io/loot-tracker-releases/#preview)
 
-## New in [1.0.62](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.62)
+## New in [1.0.63](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.63)
+
+- **Trash/h without Agris** now uses only that run’s drops and loot scroll levels. It removes the assumed +300% bonus from drops boosted by Agris Fever. This works for live and saved runs, even if Agris was on throughout.
+- The **Loot scroll is still on** reminder waits until your grind pauses or ends. Resuming your grind or turning off the scroll cancels a pending reminder.
+- Item and monster names can refresh after a game update even when some item details are unavailable. Loot Tracker keeps previously verified details where possible.
+
+## Also in [1.0.62](https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.62)
 
 - **Gathering** shows Mystery Crystal Chest rewards separately from Afuaru loot. Your silver total accounts for the Gold Keys you spent.
 - Loot Tracker recognizes more Afuaru encounters and refreshes corrected results while your gathering session is open.

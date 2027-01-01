@@ -33,15 +33,15 @@
 <a class="button linux" href="https://github.com/cross-bdo/loot-tracker-releases/releases/latest/download/LootTracker-linux-x86_64"><svg aria-hidden="true" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Linux</a>
 </div>
 <small>Windows x64 or Linux x86-64 <span>·</span> No tracker account required</small>
-<p class="news"><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.62">New in 1.0.62 · Mystery Crystal Chests, Afuaru loot and more complete boss rewards ↗</a></p>
+<p class="news"><a href="https://github.com/cross-bdo/loot-tracker-releases/releases/tag/v1.0.63">New in 1.0.63 · Agris estimates for each run and better-timed loot scroll reminders ↗</a></p>
 </div></section>
 <section class="wrap preview" id="preview">
 <div class="caption"><h2>Explore the dashboard</h2><span class="sample">Sample data</span></div>
 <div class="screens">
 <article id="live">
-<a class="preview-shot" data-title="Live session" href="session.png" aria-label="Enlarge Live session screenshot"><img class="screen" src="session.png" alt="Live Event Horizon session showing trash per hour with and without Agris, XP gained, a five-minute pace chart, item values and zone events" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
+<a class="preview-shot" data-title="Live session" href="session.png" aria-label="Enlarge Live session screenshot"><img class="screen" src="session.png" alt="Event Horizon with a level 2 loot scroll and Agris on throughout, showing 49,394 trash per hour and an estimated 19,758 without Agris" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
 <h3>Live session</h3>
-<p>See combat XP gained and your hourly rate. Compare trash per hour with the <strong>Without Agris</strong> estimate. Start tracking before your first kill to capture Agris spending.</p>
+<p>Track combat XP and compare your trash per hour with an estimate for the same run without Agris. Start tracking before your first kill to capture Agris spending.</p>
 </article>
 <article id="alerts">
 <a class="preview-shot" data-title="Overlay &amp; alerts" href="settings.png" aria-label="Enlarge Overlay &amp; alerts screenshot"><img class="screen" src="settings.png" alt="Settings with loot scroll warnings, NA world boss countdowns, voice reminders and alert volume" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
@@ -71,7 +71,7 @@
 <article id="history">
 <a class="preview-shot" data-title="Grinding" href="history.png" aria-label="Enlarge Grinding screenshot"><img class="screen" src="history.png" loading="lazy" alt="Grinding history with trash and silver per hour and a Garmoth Upload button for each run" width="1200" height="780"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
 <h3>Grinding</h3>
-<p>Saved runs use the corrected Agris estimate automatically. Upload a saved run to Garmoth and choose the grind spot if prompted.</p>
+<p>Open a saved run to see its loot breakdown and Agris estimate. Upload a run to Garmoth and choose the grind spot if prompted.</p>
 </article>
 <article id="gathering">
 <a class="preview-shot" data-title="Gathering" href="gathering.png" aria-label="Enlarge Gathering screenshot"><img class="screen" src="gathering.png" loading="lazy" alt="Gathering route with eight successful minigames, one Afuaru looted, two Mystery Crystal Chests opened and two Gold Keys deducted" width="1200" height="900"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>Enlarge</span></a>
@@ -103,9 +103,9 @@
 <div>
 <p class="label">Setup</p>
 <h2>Start tracking</h2>
-<p>Save the download in a writable folder and open it before or during play. Loot Tracker records new activity once connected. Start Black Desert to load item names and vendor prices from the game.</p>
+<p>Save the download in a writable folder and open it before or during play. Loot Tracker records new activity once connected. Start Black Desert to load item and monster names. Some item details may be unavailable after a game update.</p>
 <h3>Loot scroll alerts</h3>
-<p>Get a warning when you collect trash with your scroll off or leave it on when you pause or stop. In <strong>Settings → Overlay &amp; alerts</strong>, choose on-screen or voice alerts, or both.</p>
+<p>Get a warning when you collect trash with your scroll off. If you leave it on, the reminder waits until your grind pauses or ends. Choose on-screen or voice alerts, or both, in <strong>Settings → Overlay &amp; alerts</strong>.</p>
 <h3>Game clock</h3>
 <p>In the same tab, turn on <strong>Game clock</strong> to see the in-game time and how long until day or night, even between sessions.</p>
 <img class="clock" src="game-clock.png" width="274" height="36" alt="At 22:00 in game, 40 real minutes remain until day">
@@ -123,6 +123,7 @@
 <p>Open the file and approve the recorder permission. You’ll need Proton or Wine, X11 or XWayland, graphics libraries, <code>pkexec</code> and <code>setcap</code>. The overlay requires the Omarchy plugin. Voice alerts use <code>pw-play</code>, <code>paplay</code> or <code>aplay</code>.</p>
 </div></div></section>
 <section class="wrap split" id="faq"><h2>Common questions</h2><div>
+<details><summary>How is trash per hour without Agris estimated?</summary><p>Loot Tracker uses only that run’s drops, loot scroll levels and active time. It removes the bonus from Agris-boosted drops and leaves other drops unchanged. It assumes fully upgraded Agris Fever (+300%). With a level 2 loot scroll, for example, 50 boosted trash counts as 20 without Agris.</p><p>The estimate works even if Agris was on for the entire run. A dash means the tracker is still loading or lacks enough information for that run.</p></details>
 <details><summary>How do I check my recent earnings?</summary><p>On the <strong>Live session</strong> pace chart, choose 5, 15 or 30 minutes to see silver per hour over that stretch of active grinding.</p></details>
 <details><summary>Why is a run missing from the clear pace chart?</summary><p>Clear pace compares up to 30 recorded runs at the same spot with the same class. Each needs at least 15 minutes of grinding, no tracking gaps and 10 full minutes outside known events. Imported runs still count toward your totals.</p></details>
 <details><summary>Why is my price refresh queued?</summary><p>Loot Tracker checks orders for one item per minute. Market maintenance can delay a check. If it fails, you keep the last known price. Refreshing leaves prices you set yourself unchanged.</p></details>
